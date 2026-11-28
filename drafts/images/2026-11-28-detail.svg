@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EC"/>
+      <stop offset="100%" stop-color="#FBE3C6"/>
+    </linearGradient>
+    <linearGradient id="colGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEFDD"/>
+      <stop offset="100%" stop-color="#F6CFA0"/>
+    </linearGradient>
+    <linearGradient id="colGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1E3"/>
+      <stop offset="100%" stop-color="#FFD3AE"/>
+    </linearGradient>
+    <linearGradient id="badgeGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC08A"/>
+      <stop offset="100%" stop-color="#D96A2B"/>
+    </linearGradient>
+    <linearGradient id="badgeGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE3B0"/>
+      <stop offset="100%" stop-color="#E0973F"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D96A2B"/>
+      <stop offset="100%" stop-color="#E0973F"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5A3010" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="48" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3010" text-anchor="middle">연말 전 vs 연말 대출 금리, 체감 비교 (예시)</text>
+
+  <!-- Column A: 연말 전(평소) -->
+  <rect x="60" y="90" width="300" height="430" rx="22" fill="url(#colGradA)" filter="url(#cardShadow)"/>
+  <circle cx="110" cy="140" r="26" fill="url(#badgeGradA)"/>
+  <text x="110" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3010" text-anchor="middle">1</text>
+  <text x="150" y="148" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#5A3010">평소 (연말 전)</text>
+
+  <rect x="90" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="208" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">한도 여유 있는</text>
+  <text x="110" y="228" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">편</text>
+
+  <rect x="90" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="283" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">금리 예시: 연 4%대</text>
+  <text x="110" y="303" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">(실제와 다를 수 있음)</text>
+
+  <rect x="90" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="358" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">갈아타기 문의</text>
+  <text x="110" y="378" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">비교적 수월</text>
+
+  <rect x="90" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="433" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">은행별 총량</text>
+  <text x="110" y="453" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">관리 압박</text>
+  <text x="110" y="473" font-family="Arial, sans-serif" font-size="16" fill="#7A3B10">상대적으로 낮음</text>
+
+  <!-- Arrow -->
+  <g transform="translate(400,300)">
+    <path d="M -28,-18 L 28,-18 L 28,-34 L 60,0 L 28,34 L 28,18 L -28,18 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)"/>
+  </g>
+
+  <!-- Column B: 연말 -->
+  <rect x="440" y="90" width="300" height="430" rx="22" fill="url(#colGradB)" filter="url(#cardShadow)"/>
+  <circle cx="490" cy="140" r="26" fill="url(#badgeGradB)"/>
+  <text x="490" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3010" text-anchor="middle">2</text>
+  <text x="530" y="148" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#5A3010">지금 (연말)</text>
+
+  <rect x="470" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="208" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">한도 소진 우려</text>
+  <text x="490" y="228" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">커짐</text>
+
+  <rect x="470" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="283" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">금리 예시: 연 5%대</text>
+  <text x="490" y="303" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">(실제와 다를 수 있음)</text>
+
+  <rect x="470" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="358" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">은행별 인상 폭·</text>
+  <text x="490" y="378" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">시점 제각각</text>
+
+  <rect x="470" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="433" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">연초 한도 재개 시</text>
+  <text x="490" y="453" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">완화 가능성</text>
+  <text x="490" y="473" font-family="Arial, sans-serif" font-size="16" fill="#8A4A14">(확정 전 단계)</text>
+
+  <text x="400" y="565" font-family="Arial, sans-serif" font-size="15" fill="#6A3A12" text-anchor="middle">※ 위 수치는 이해를 돕기 위한 예시이며 실제 금리·시기와 다를 수 있습니다</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EC"/>
+      <stop offset="100%" stop-color="#FBE3C6"/>
+    </linearGradient>
+    <linearGradient id="cardGradA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFEFDD"/>
+      <stop offset="100%" stop-color="#F6CFA0"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC08A"/>
+      <stop offset="100%" stop-color="#D96A2B"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D96A2B"/>
+      <stop offset="100%" stop-color="#E0973F"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5A3010" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="46" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3010" text-anchor="middle">대출 갈아타기, 이렇게 진행됩니다</text>
+
+  <!-- Step 1 -->
+  <rect x="90" y="72" width="620" height="90" rx="20" fill="url(#cardGradA)" filter="url(#cardShadow)"/>
+  <circle cx="150" cy="117" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="150" y="126" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#5A3010" text-anchor="middle">1</text>
+  <text x="200" y="110" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#5A3010">내 대출 조건 조회</text>
+  <text x="200" y="136" font-family="Arial, sans-serif" font-size="15" fill="#7A3B10">현재 금리·잔액·상환 방식을 앱에서 확인</text>
+
+  <g transform="translate(400,178)"><path d="M -14,0 L 14,0 L 14,-14 L 32,8 L 14,30 L 14,16 L -14,16 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)" transform="rotate(90)"/></g>
+
+  <!-- Step 2 -->
+  <rect x="90" y="206" width="620" height="90" rx="20" fill="url(#cardGradA)" filter="url(#cardShadow)"/>
+  <circle cx="150" cy="251" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="150" y="260" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#5A3010" text-anchor="middle">2</text>
+  <text x="200" y="244" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#5A3010">여러 금융사 금리 비교</text>
+  <text x="200" y="270" font-family="Arial, sans-serif" font-size="15" fill="#7A3B10">비교 앱에서 적용 가능한 금리·한도를 한눈에</text>
+
+  <g transform="translate(400,312)"><path d="M -14,0 L 14,0 L 14,-14 L 32,8 L 14,30 L 14,16 L -14,16 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)" transform="rotate(90)"/></g>
+
+  <!-- Step 3 -->
+  <rect x="90" y="340" width="620" height="90" rx="20" fill="url(#cardGradA)" filter="url(#cardShadow)"/>
+  <circle cx="150" cy="385" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="150" y="394" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#5A3010" text-anchor="middle">3</text>
+  <text x="200" y="378" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#5A3010">부대비용까지 꼼꼼히 확인</text>
+  <text x="200" y="404" font-family="Arial, sans-serif" font-size="15" fill="#7A3B10">중도상환수수료·신용점수 영향 등 체크</text>
+
+  <g transform="translate(400,446)"><path d="M -14,0 L 14,0 L 14,-14 L 32,8 L 14,30 L 14,16 L -14,16 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)" transform="rotate(90)"/></g>
+
+  <!-- Step 4 -->
+  <rect x="90" y="474" width="620" height="90" rx="20" fill="url(#cardGradA)" filter="url(#cardShadow)"/>
+  <circle cx="150" cy="519" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="150" y="528" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#5A3010" text-anchor="middle">4</text>
+  <text x="200" y="512" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#5A3010">최종 비교 후 신청</text>
+  <text x="200" y="538" font-family="Arial, sans-serif" font-size="15" fill="#7A3B10">필요하면 은행 상담으로 조건 한 번 더 확인</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8EE"/>
+      <stop offset="100%" stop-color="#FFE3B0"/>
+    </linearGradient>
+    <linearGradient id="cardBeforeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF3E0"/>
+    </linearGradient>
+    <linearGradient id="cardAfterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE3C4"/>
+    </linearGradient>
+    <linearGradient id="barBeforeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFC08A"/>
+      <stop offset="100%" stop-color="#E08A3C"/>
+    </linearGradient>
+    <linearGradient id="barAfterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2A15A"/>
+      <stop offset="100%" stop-color="#D1472A"/>
+    </linearGradient>
+    <linearGradient id="badge1Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD9A0"/>
+      <stop offset="100%" stop-color="#E08A3C"/>
+    </linearGradient>
+    <linearGradient id="badge2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2A15A"/>
+      <stop offset="100%" stop-color="#C13E1E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5A3010" flood-opacity="0.18"/>
+    </filter>
+    <filter id="smallShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5A3010" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#5A3010" text-anchor="middle">스트레스 DSR, 단계가 오를수록 한도는 줄어듭니다</text>
+  <text x="400" y="84" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#9A6A33" text-anchor="middle">(아래 수치는 이해를 돕기 위한 예시이며 실제 한도와 다릅니다)</text>
+
+  <!-- before card -->
+  <g transform="translate(70,130)">
+    <rect x="0" y="0" width="300" height="400" rx="24" fill="url(#cardBeforeGrad)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="48" r="26" fill="url(#badge1Grad)" filter="url(#smallShadow)"/>
+    <text x="48" y="56" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3010" text-anchor="middle">1</text>
+    <text x="150" y="56" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#5A3010" text-anchor="middle">이전 단계 적용</text>
+
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A6A33">가산금리 적용 범위</text>
+    <rect x="30" y="140" width="240" height="18" rx="9" fill="#FFE3B0"/>
+    <rect x="30" y="140" width="130" height="18" rx="9" fill="url(#barBeforeGrad)"/>
+
+    <text x="30" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A6A33">대출한도 (예시)</text>
+    <rect x="30" y="210" width="240" height="18" rx="9" fill="#FFE3B0"/>
+    <rect x="30" y="210" width="210" height="18" rx="9" fill="url(#barBeforeGrad)"/>
+    <text x="270" y="255" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#D96A2B" text-anchor="end">예시 1억원</text>
+
+    <text x="30" y="320" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#7A5230">· 금리 상승 위험을 일부만 반영</text>
+    <text x="30" y="348" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#7A5230">· 상대적으로 한도 여유 있음</text>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(400,330)">
+    <path d="M -28,0 L 20,0 L 20,-16 L 48,0 L 20,16 L 20,0" fill="#D96A2B" filter="url(#smallShadow)"/>
+  </g>
+
+  <!-- after card -->
+  <g transform="translate(430,130)">
+    <rect x="0" y="0" width="300" height="400" rx="24" fill="url(#cardAfterGrad)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="48" r="26" fill="url(#badge2Grad)" filter="url(#smallShadow)"/>
+    <text x="48" y="56" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="150" y="56" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#5A3010" text-anchor="middle">3단계 적용</text>
+
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A6A33">가산금리 적용 범위</text>
+    <rect x="30" y="140" width="240" height="18" rx="9" fill="#FFE3B0"/>
+    <rect x="30" y="140" width="220" height="18" rx="9" fill="url(#barAfterGrad)"/>
+
+    <text x="30" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A6A33">대출한도 (예시)</text>
+    <rect x="30" y="210" width="240" height="18" rx="9" fill="#FFE3B0"/>
+    <rect x="30" y="210" width="140" height="18" rx="9" fill="url(#barAfterGrad)"/>
+    <text x="270" y="255" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#C13E1E" text-anchor="end">예시 8천만원</text>
+
+    <text x="30" y="320" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#7A5230">· 금리 상승 위험을 더 넓게 반영</text>
+    <text x="30" y="348" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#7A5230">· 같은 소득이라도 한도 줄어들 수 있음</text>
+  </g>
+</svg>

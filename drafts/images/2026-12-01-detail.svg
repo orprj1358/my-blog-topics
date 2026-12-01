@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF5FC"/>
+      <stop offset="100%" stop-color="#CFE1F7"/>
+    </linearGradient>
+    <linearGradient id="cardBeforeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7F0FB"/>
+    </linearGradient>
+    <linearGradient id="cardAfterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D7E7FA"/>
+    </linearGradient>
+    <linearGradient id="barBeforeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9FC4F0"/>
+      <stop offset="100%" stop-color="#3E6FB0"/>
+    </linearGradient>
+    <linearGradient id="barAfterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6FA8DC"/>
+      <stop offset="100%" stop-color="#C13E1E"/>
+    </linearGradient>
+    <linearGradient id="badge1Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9FC4F0"/>
+      <stop offset="100%" stop-color="#3E6FB0"/>
+    </linearGradient>
+    <linearGradient id="badge2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6FA8DC"/>
+      <stop offset="100%" stop-color="#C13E1E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#132A47" flood-opacity="0.2"/>
+    </filter>
+    <filter id="smallShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#132A47" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#132A47" text-anchor="middle">현실화율이 오르면 공시가격과 부담이 함께 올라갑니다</text>
+  <text x="400" y="84" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#2F5A8F" text-anchor="middle">(아래 수치는 이해를 돕기 위한 예시이며 실제 수치와 다릅니다)</text>
+
+  <!-- before card -->
+  <g transform="translate(70,130)">
+    <rect x="0" y="0" width="300" height="400" rx="24" fill="url(#cardBeforeGrad)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="48" r="26" fill="url(#badge1Grad)" filter="url(#smallShadow)"/>
+    <text x="48" y="56" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="155" y="56" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#132A47" text-anchor="middle">현실화율 유지 시</text>
+
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2F5A8F">공시가격 수준 (예시)</text>
+    <rect x="30" y="140" width="240" height="18" rx="9" fill="#DCEBFB"/>
+    <rect x="30" y="140" width="130" height="18" rx="9" fill="url(#barBeforeGrad)"/>
+
+    <text x="30" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2F5A8F">보유세·건보료 부담 (예시)</text>
+    <rect x="30" y="210" width="240" height="18" rx="9" fill="#DCEBFB"/>
+    <rect x="30" y="210" width="120" height="18" rx="9" fill="url(#barBeforeGrad)"/>
+    <text x="270" y="255" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#2F5A8F" text-anchor="end">예시 수준 유지</text>
+
+    <text x="30" y="320" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#355A82">· 시세 반영 비율 현재와 비슷</text>
+    <text x="30" y="348" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#355A82">· 세부담 변화 상대적으로 적음</text>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(400,330)">
+    <path d="M -28,0 L 20,0 L 20,-16 L 48,0 L 20,16 L 20,0" fill="#3E6FB0" filter="url(#smallShadow)"/>
+  </g>
+
+  <!-- after card -->
+  <g transform="translate(430,130)">
+    <rect x="0" y="0" width="300" height="400" rx="24" fill="url(#cardAfterGrad)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="48" r="26" fill="url(#badge2Grad)" filter="url(#smallShadow)"/>
+    <text x="48" y="56" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="155" y="56" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#132A47" text-anchor="middle">현실화율 상향 시</text>
+
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2F5A8F">공시가격 수준 (예시)</text>
+    <rect x="30" y="140" width="240" height="18" rx="9" fill="#DCEBFB"/>
+    <rect x="30" y="140" width="210" height="18" rx="9" fill="url(#barAfterGrad)"/>
+
+    <text x="30" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2F5A8F">보유세·건보료 부담 (예시)</text>
+    <rect x="30" y="210" width="240" height="18" rx="9" fill="#DCEBFB"/>
+    <rect x="30" y="210" width="200" height="18" rx="9" fill="url(#barAfterGrad)"/>
+    <text x="270" y="255" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#C13E1E" text-anchor="end">예시 부담 증가</text>
+
+    <text x="30" y="320" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#355A82">· 시세 반영 비율 더 높아짐</text>
+    <text x="30" y="348" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#355A82">· 1주택자도 감면 요건 점검 필요</text>
+  </g>
+</svg>

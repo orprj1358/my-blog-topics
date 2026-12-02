@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FD"/>
+      <stop offset="100%" stop-color="#D2E3F8"/>
+    </linearGradient>
+    <linearGradient id="card1Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E9F1FB"/>
+    </linearGradient>
+    <linearGradient id="card2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEBFB"/>
+    </linearGradient>
+    <linearGradient id="card3Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D2E3F8"/>
+    </linearGradient>
+    <linearGradient id="badge1Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A7CDF4"/>
+      <stop offset="100%" stop-color="#3A6EA8"/>
+    </linearGradient>
+    <linearGradient id="badge2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6FA2D8"/>
+      <stop offset="100%" stop-color="#2C5684"/>
+    </linearGradient>
+    <linearGradient id="badge3Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F0A85E"/>
+      <stop offset="100%" stop-color="#C85A2E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#112846" flood-opacity="0.2"/>
+    </filter>
+    <filter id="smallShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#112846" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="52" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#112846" text-anchor="middle">종부세 고지서 받으면 이 순서로 확인하세요</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#2C5684" text-anchor="middle">(일반적인 절차 흐름이며, 세부 기한·요건은 본인 고지서로 확인이 필요합니다)</text>
+
+  <!-- step 1 -->
+  <g transform="translate(60,120)">
+    <rect x="0" y="0" width="200" height="380" rx="22" fill="url(#card1Grad)" filter="url(#cardShadow)"/>
+    <circle cx="100" cy="46" r="28" fill="url(#badge1Grad)" filter="url(#smallShadow)"/>
+    <text x="100" y="55" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#112846" text-anchor="middle">고지서 확인</text>
+    <line x1="30" y1="130" x2="170" y2="130" stroke="#C7DCF5" stroke-width="2"/>
+    <text x="24" y="168" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 보유 주택 수·공시가격</text>
+    <text x="24" y="192" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  일치 여부</text>
+    <text x="24" y="226" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 과세표준·산출 세액</text>
+    <text x="24" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  내역 확인</text>
+    <text x="24" y="284" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 납부 기한(12월</text>
+    <text x="24" y="308" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  중순) 메모</text>
+  </g>
+
+  <!-- arrow 1 -->
+  <g transform="translate(278,300)">
+    <path d="M -18,0 L 18,0 L 18,-14 L 42,0 L 18,14 L 18,0" fill="#3A6EA8" filter="url(#smallShadow)"/>
+  </g>
+
+  <!-- step 2 -->
+  <g transform="translate(300,120)">
+    <rect x="0" y="0" width="200" height="380" rx="22" fill="url(#card2Grad)" filter="url(#cardShadow)"/>
+    <circle cx="100" cy="46" r="28" fill="url(#badge2Grad)" filter="url(#smallShadow)"/>
+    <text x="100" y="55" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#112846" text-anchor="middle">공제 요건 점검</text>
+    <line x1="30" y1="130" x2="170" y2="130" stroke="#C7DCF5" stroke-width="2"/>
+    <text x="24" y="168" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 1세대 1주택자</text>
+    <text x="24" y="192" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  공제 반영 여부</text>
+    <text x="24" y="226" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 고령자·장기보유</text>
+    <text x="24" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  공제 적용 여부</text>
+    <text x="24" y="284" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 빠졌다면 정정</text>
+    <text x="24" y="308" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  요청 절차 확인</text>
+  </g>
+
+  <!-- arrow 2 -->
+  <g transform="translate(518,300)">
+    <path d="M -18,0 L 18,0 L 18,-14 L 42,0 L 18,14 L 18,0" fill="#3A6EA8" filter="url(#smallShadow)"/>
+  </g>
+
+  <!-- step 3 -->
+  <g transform="translate(540,120)">
+    <rect x="0" y="0" width="200" height="380" rx="22" fill="url(#card3Grad)" filter="url(#cardShadow)"/>
+    <circle cx="100" cy="46" r="28" fill="url(#badge3Grad)" filter="url(#smallShadow)"/>
+    <text x="100" y="55" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#112846" text-anchor="middle">분납·이의신청</text>
+    <line x1="30" y1="130" x2="170" y2="130" stroke="#C7DCF5" stroke-width="2"/>
+    <text x="24" y="168" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 부담 크면 분납</text>
+    <text x="24" y="192" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  신청 가능 여부</text>
+    <text x="24" y="226" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 금액에 이의 있으면</text>
+    <text x="24" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  기간 내 이의신청</text>
+    <text x="24" y="284" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">· 처리 결과 문서로</text>
+    <text x="24" y="308" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#355A82">  보관해두기</text>
+  </g>
+</svg>

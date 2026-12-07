@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6E9"/>
+      <stop offset="100%" stop-color="#FBE2C3"/>
+    </linearGradient>
+    <linearGradient id="colGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEFD9"/>
+      <stop offset="100%" stop-color="#F6D3A4"/>
+    </linearGradient>
+    <linearGradient id="colGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE7CF"/>
+      <stop offset="100%" stop-color="#F0C090"/>
+    </linearGradient>
+    <linearGradient id="badgeGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD9A0"/>
+      <stop offset="100%" stop-color="#D98B2E"/>
+    </linearGradient>
+    <linearGradient id="badgeGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC178"/>
+      <stop offset="100%" stop-color="#B05A1C"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D98B2E"/>
+      <stop offset="100%" stop-color="#B05A1C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#4A2A12" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="50" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="22" font-weight="800" fill="#4A2A12" text-anchor="middle">대출 계획, 어떤 순서로 세워야 할까</text>
+
+  <!-- Column A: 기존 방식 -->
+  <rect x="60" y="90" width="300" height="430" rx="22" fill="url(#colGradA)" filter="url(#cardShadow)"/>
+  <circle cx="110" cy="140" r="26" fill="url(#badgeGradA)"/>
+  <text x="110" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4A2A12" text-anchor="middle">1</text>
+  <text x="150" y="148" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="800" fill="#4A2A12">기존 방식</text>
+
+  <rect x="90" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="208" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">희망 매입가·대출액을</text>
+  <text x="110" y="228" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">먼저 정함</text>
+
+  <rect x="90" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="283" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">은행 방문 후에야</text>
+  <text x="110" y="303" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">실제 한도 확인</text>
+
+  <rect x="90" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="358" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">예상보다 한도가 적으면</text>
+  <text x="110" y="378" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">계획이 흔들림</text>
+
+  <rect x="90" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="433" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">스트레스 DSR로 한도가</text>
+  <text x="110" y="453" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">더 줄어 당혹스러울</text>
+  <text x="110" y="473" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">수 있음</text>
+
+  <!-- Arrow -->
+  <g transform="translate(400,300)">
+    <path d="M -28,-18 L 28,-18 L 28,-34 L 60,0 L 28,34 L 28,18 L -28,18 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)"/>
+  </g>
+
+  <!-- Column B: 추천 방식 -->
+  <rect x="440" y="90" width="300" height="430" rx="22" fill="url(#colGradB)" filter="url(#cardShadow)"/>
+  <circle cx="490" cy="140" r="26" fill="url(#badgeGradB)"/>
+  <text x="490" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#3A1F0A" text-anchor="middle">2</text>
+  <text x="530" y="148" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="800" fill="#3A1F0A">추천 방식</text>
+
+  <rect x="470" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="208" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">소득·기존 대출을</text>
+  <text x="490" y="228" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">먼저 점검</text>
+
+  <rect x="470" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="283" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">스트레스 DSR 적용한</text>
+  <text x="490" y="303" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">실제 한도 먼저 파악</text>
+
+  <rect x="470" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="358" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">한도에 맞춰 매입가·</text>
+  <text x="490" y="378" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">대출 계획 조정</text>
+
+  <rect x="470" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="433" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">여러 금융회사 조건을</text>
+  <text x="490" y="453" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">비교해 선택 폭</text>
+  <text x="490" y="473" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">넓히기</text>
+
+  <text x="400" y="565" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#5A3010" text-anchor="middle">※ 위 절차는 이해를 돕기 위한 예시이며 실제 대출 과정과 다를 수 있습니다</text>
+</svg>

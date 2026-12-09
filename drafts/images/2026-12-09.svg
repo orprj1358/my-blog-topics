@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8FBF4"/>
+      <stop offset="50%" stop-color="#2D7A8C"/>
+      <stop offset="100%" stop-color="#151B45"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9FF0DD" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#9FF0DD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8A9BFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#8A9BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nodeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFE9FF"/>
+      <stop offset="100%" stop-color="#4C6BD4"/>
+    </linearGradient>
+    <linearGradient id="nodeGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8F6E8"/>
+      <stop offset="100%" stop-color="#2A9D8F"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.97"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE9B8"/>
+      <stop offset="100%" stop-color="#E8A23B"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0B1230" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="130" r="270" fill="url(#glow1)"/>
+  <circle cx="110" cy="560" r="260" fill="url(#glow2)"/>
+
+  <!-- multi-step agent path, right side -->
+  <g filter="url(#softShadow)">
+    <path d="M 760 470 L 900 400 L 1010 460 L 1110 380" stroke="#CFE9FF" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="760" cy="470" r="22" fill="url(#nodeGradB)"/>
+    <circle cx="900" cy="400" r="26" fill="url(#nodeGrad)"/>
+    <circle cx="1010" cy="460" r="22" fill="url(#nodeGradB)"/>
+    <circle cx="1110" cy="380" r="30" fill="url(#badgeGrad)"/>
+    <text x="1110" y="389" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#6B3E05" text-anchor="middle">✓</text>
+  </g>
+
+  <!-- small chip/agent icon accent -->
+  <g transform="translate(300,230)" filter="url(#softShadow)">
+    <circle cx="0" cy="0" r="42" fill="url(#nodeGradB)"/>
+    <rect x="-16" y="-18" width="32" height="26" rx="8" fill="#0E3A3A"/>
+    <circle cx="-8" cy="-6" r="4" fill="#BFF3E6"/>
+    <circle cx="8" cy="-6" r="4" fill="#BFF3E6"/>
+    <line x1="0" y1="8" x2="0" y2="20" stroke="#0E3A3A" stroke-width="4"/>
+  </g>
+
+  <!-- title card -->
+  <g transform="translate(80,80)">
+    <rect x="-20" y="-55" width="760" height="250" rx="28" fill="url(#cardGrad)" filter="url(#softShadow)"/>
+    <text x="10" y="0" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="30" font-weight="800" fill="#151B45">AI 에이전트 시대,</text>
+    <text x="10" y="55" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="30" font-weight="800" fill="#151B45">일 잘하는 AI가 온다</text>
+    <rect x="10" y="82" width="150" height="10" rx="5" fill="#2D7A8C"/>
+  </g>
+
+  <text x="80" y="580" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#E8FBF4" opacity="0.95">AI NEWS</text>
+</svg>

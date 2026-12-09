@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0FBF7"/>
+      <stop offset="100%" stop-color="#EAF1FF"/>
+    </linearGradient>
+    <linearGradient id="colA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DCEBFF"/>
+      <stop offset="100%" stop-color="#BBD1F5"/>
+    </linearGradient>
+    <linearGradient id="colB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D7F7EC"/>
+      <stop offset="100%" stop-color="#AEE9D6"/>
+    </linearGradient>
+    <linearGradient id="badgeA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFE9FF"/>
+      <stop offset="100%" stop-color="#4C6BD4"/>
+    </linearGradient>
+    <linearGradient id="badgeB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8F6E8"/>
+      <stop offset="100%" stop-color="#2A9D8F"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#1A2A5E" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="42" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="24" font-weight="800" fill="#151B45" text-anchor="middle">챗봇형 AI vs AI 에이전트, 무엇이 다를까</text>
+
+  <!-- Column A: 챗봇형 AI -->
+  <g>
+    <rect x="50" y="80" width="300" height="480" rx="24" fill="url(#colA)" opacity="0.5"/>
+    <text x="200" y="118" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="20" font-weight="800" fill="#2A3E8C" text-anchor="middle">기존 챗봇형 AI</text>
+
+    <g filter="url(#cardShadow)">
+      <rect x="80" y="150" width="240" height="90" rx="18" fill="#FFFFFF"/>
+      <circle cx="115" cy="195" r="22" fill="url(#badgeA)"/>
+      <text x="115" y="203" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#1A2A5E" text-anchor="middle">1</text>
+      <text x="155" y="188" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="17" font-weight="700" fill="#1A2A5E">질문을</text>
+      <text x="155" y="214" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="17" font-weight="700" fill="#1A2A5E">던진다</text>
+    </g>
+
+    <line x1="200" y1="248" x2="200" y2="288" stroke="#8FA6DE" stroke-width="4"/>
+    <polygon points="192,282 200,296 208,282" fill="#8FA6DE"/>
+
+    <g filter="url(#cardShadow)">
+      <rect x="80" y="300" width="240" height="90" rx="18" fill="#FFFFFF"/>
+      <circle cx="115" cy="345" r="22" fill="url(#badgeA)"/>
+      <text x="115" y="353" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#1A2A5E" text-anchor="middle">2</text>
+      <text x="155" y="338" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="17" font-weight="700" fill="#1A2A5E">답변을</text>
+      <text x="155" y="364" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="17" font-weight="700" fill="#1A2A5E">받는다</text>
+    </g>
+
+    <text x="200" y="470" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#3A4A8C" text-anchor="middle">대화 한 번으로 끝나는</text>
+    <text x="200" y="492" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#3A4A8C" text-anchor="middle">단일 응답 구조</text>
+  </g>
+
+  <!-- Column B: AI 에이전트 -->
+  <g>
+    <rect x="450" y="80" width="300" height="480" rx="24" fill="url(#colB)" opacity="0.5"/>
+    <text x="600" y="118" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="20" font-weight="800" fill="#1E6E62" text-anchor="middle">AI 에이전트</text>
+
+    <g filter="url(#cardShadow)">
+      <rect x="480" y="138" width="240" height="64" rx="16" fill="#FFFFFF"/>
+      <circle cx="512" cy="170" r="18" fill="url(#badgeB)"/>
+      <text x="512" y="176" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0E3A3A" text-anchor="middle">1</text>
+      <text x="542" y="176" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="700" fill="#0E3A3A">목표를 이해한다</text>
+    </g>
+
+    <line x1="600" y1="202" x2="600" y2="222" stroke="#6FC2AC" stroke-width="3"/>
+
+    <g filter="url(#cardShadow)">
+      <rect x="480" y="224" width="240" height="64" rx="16" fill="#FFFFFF"/>
+      <circle cx="512" cy="256" r="18" fill="url(#badgeB)"/>
+      <text x="512" y="262" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0E3A3A" text-anchor="middle">2</text>
+      <text x="542" y="262" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="700" fill="#0E3A3A">정보를 탐색한다</text>
+    </g>
+
+    <line x1="600" y1="288" x2="600" y2="308" stroke="#6FC2AC" stroke-width="3"/>
+
+    <g filter="url(#cardShadow)">
+      <rect x="480" y="310" width="240" height="64" rx="16" fill="#FFFFFF"/>
+      <circle cx="512" cy="342" r="18" fill="url(#badgeB)"/>
+      <text x="512" y="348" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0E3A3A" text-anchor="middle">3</text>
+      <text x="542" y="348" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="700" fill="#0E3A3A">단계별로 실행한다</text>
+    </g>
+
+    <line x1="600" y1="374" x2="600" y2="394" stroke="#6FC2AC" stroke-width="3"/>
+
+    <g filter="url(#cardShadow)">
+      <rect x="480" y="396" width="240" height="64" rx="16" fill="#FFFFFF"/>
+      <circle cx="512" cy="428" r="18" fill="url(#badgeB)"/>
+      <text x="512" y="434" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0E3A3A" text-anchor="middle">4</text>
+      <text x="542" y="434" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="700" fill="#0E3A3A">결과를 확인한다</text>
+    </g>
+
+    <text x="600" y="490" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#1E6E62" text-anchor="middle">목표 달성까지</text>
+    <text x="600" y="512" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#1E6E62" text-anchor="middle">여러 단계를 스스로 수행</text>
+  </g>
+</svg>

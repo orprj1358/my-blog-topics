@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6E9"/>
+      <stop offset="100%" stop-color="#FBE2C3"/>
+    </linearGradient>
+    <linearGradient id="colGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEFD9"/>
+      <stop offset="100%" stop-color="#F6D3A4"/>
+    </linearGradient>
+    <linearGradient id="colGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE7CF"/>
+      <stop offset="100%" stop-color="#F0C090"/>
+    </linearGradient>
+    <linearGradient id="badgeGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD9A0"/>
+      <stop offset="100%" stop-color="#D98B2E"/>
+    </linearGradient>
+    <linearGradient id="badgeGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC178"/>
+      <stop offset="100%" stop-color="#B05A1C"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D98B2E"/>
+      <stop offset="100%" stop-color="#B05A1C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#4A2A12" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="50" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="22" font-weight="800" fill="#4A2A12" text-anchor="middle">주담대 만기연장, 무엇이 달라지나</text>
+
+  <!-- Column A: 기존 -->
+  <rect x="60" y="90" width="300" height="430" rx="22" fill="url(#colGradA)" filter="url(#cardShadow)"/>
+  <circle cx="110" cy="140" r="26" fill="url(#badgeGradA)"/>
+  <text x="110" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4A2A12" text-anchor="middle">1</text>
+  <text x="150" y="148" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="800" fill="#4A2A12">기존 (16일까지)</text>
+
+  <rect x="90" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="208" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">만기 도래 시</text>
+  <text x="110" y="228" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">연장 신청</text>
+
+  <rect x="90" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="283" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">특별한 문제 없으면</text>
+  <text x="110" y="303" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">대부분 연장 승인</text>
+
+  <rect x="90" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="358" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">다주택 여부는</text>
+  <text x="110" y="378" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">별도로 심사하지 않음</text>
+
+  <rect x="90" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="433" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">실수요자·다주택자</text>
+  <text x="110" y="453" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">구분 없이 비슷한</text>
+  <text x="110" y="473" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3A12">절차 적용</text>
+
+  <!-- Arrow -->
+  <g transform="translate(400,300)">
+    <path d="M -28,-18 L 28,-18 L 28,-34 L 60,0 L 28,34 L 28,18 L -28,18 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)"/>
+  </g>
+
+  <!-- Column B: 17일 이후 -->
+  <rect x="440" y="90" width="300" height="430" rx="22" fill="url(#colGradB)" filter="url(#cardShadow)"/>
+  <circle cx="490" cy="140" r="26" fill="url(#badgeGradB)"/>
+  <text x="490" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#3A1F0A" text-anchor="middle">2</text>
+  <text x="530" y="148" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="800" fill="#3A1F0A">12월 17일 이후</text>
+
+  <rect x="470" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="208" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">다주택 여부</text>
+  <text x="490" y="228" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">확인 절차 추가</text>
+
+  <rect x="470" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="283" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">상환 능력</text>
+  <text x="490" y="303" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">재심사 강화</text>
+
+  <rect x="470" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="358" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">조건 미충족 시</text>
+  <text x="490" y="378" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">연장 제한 가능</text>
+
+  <rect x="470" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="433" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">실수요자는 미리</text>
+  <text x="490" y="453" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">은행에 조건을</text>
+  <text x="490" y="473" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#4A2A12">확인해두면 유리</text>
+
+  <text x="400" y="565" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#5A3010" text-anchor="middle">※ 위 절차는 이해를 돕기 위한 예시이며 실제 심사 과정과 다를 수 있습니다</text>
+</svg>

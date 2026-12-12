@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3E0"/>
+      <stop offset="50%" stop-color="#E08A3C"/>
+      <stop offset="100%" stop-color="#5A3310"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD9A0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A764" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#F2A764" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE6BF"/>
+      <stop offset="100%" stop-color="#B9661E"/>
+    </linearGradient>
+    <linearGradient id="calGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE1B0"/>
+      <stop offset="100%" stop-color="#8F4A14"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD9A0"/>
+      <stop offset="100%" stop-color="#8F4A14"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#5A3310" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="120" r="260" fill="url(#glow1)"/>
+  <circle cx="130" cy="540" r="260" fill="url(#glow2)"/>
+
+  <!-- coin / percent motif, right side -->
+  <g transform="translate(980,410)" filter="url(#softShadow)">
+    <circle cx="0" cy="0" r="100" fill="url(#coinGrad)"/>
+    <circle cx="-28" cy="-28" r="16" fill="none" stroke="#5A3310" stroke-width="7"/>
+    <circle cx="28" cy="28" r="16" fill="none" stroke="#5A3310" stroke-width="7"/>
+    <line x1="-34" y1="34" x2="34" y2="-34" stroke="#5A3310" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- calendar / deadline motif -->
+  <g transform="translate(270,460)" filter="url(#softShadow)">
+    <circle cx="0" cy="0" r="80" fill="url(#calGrad)"/>
+    <rect x="-34" y="-28" width="68" height="56" rx="8" fill="none" stroke="#5A3310" stroke-width="6"/>
+    <line x1="-34" y1="-10" x2="34" y2="-10" stroke="#5A3310" stroke-width="6"/>
+    <line x1="-16" y1="-36" x2="-16" y2="-20" stroke="#5A3310" stroke-width="6" stroke-linecap="round"/>
+    <line x1="16" y1="-36" x2="16" y2="-20" stroke="#5A3310" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="10" cy="12" r="5" fill="#5A3310"/>
+  </g>
+
+  <!-- small house badge, mid accent -->
+  <g transform="translate(300,200)" filter="url(#softShadow)">
+    <circle cx="0" cy="0" r="38" fill="url(#badgeGrad)"/>
+    <path d="M -16,6 L -16,-8 L 0,-22 L 16,-8 L 16,6 L 9,6 L 9,-4 L -9,-4 L -9,6 Z" fill="#5A3310"/>
+  </g>
+
+  <!-- title card -->
+  <g transform="translate(80,70)">
+    <rect x="-20" y="-55" width="880" height="260" rx="28" fill="url(#cardGrad)" filter="url(#softShadow)"/>
+    <text x="10" y="-5" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="30" font-weight="800" fill="#5A3310">지방 주담대 스트레스DSR 유예,</text>
+    <text x="10" y="55" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="30" font-weight="800" fill="#5A3310">연말 종료를 앞두고</text>
+    <rect x="10" y="82" width="150" height="10" rx="5" fill="#E08A3C"/>
+  </g>
+
+  <text x="80" y="570" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#FFF3E0" opacity="0.95">LOAN &amp; MORTGAGE</text>
+</svg>

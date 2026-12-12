@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EA"/>
+      <stop offset="100%" stop-color="#F3D9B3"/>
+    </linearGradient>
+    <linearGradient id="colGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDEBD2"/>
+      <stop offset="100%" stop-color="#EFC28C"/>
+    </linearGradient>
+    <linearGradient id="colGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBE2C0"/>
+      <stop offset="100%" stop-color="#E3AE72"/>
+    </linearGradient>
+    <linearGradient id="badgeGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE1B0"/>
+      <stop offset="100%" stop-color="#B9661E"/>
+    </linearGradient>
+    <linearGradient id="badgeGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2B978"/>
+      <stop offset="100%" stop-color="#8F4A14"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E08A3C"/>
+      <stop offset="100%" stop-color="#8F4A14"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5A3310" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="50" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="22" font-weight="800" fill="#5A3310" text-anchor="middle">12월 31일, 유예는 연장될까 종료될까</text>
+
+  <!-- Column A: 연장될 경우 -->
+  <rect x="60" y="90" width="300" height="430" rx="22" fill="url(#colGradA)" filter="url(#cardShadow)"/>
+  <circle cx="110" cy="140" r="26" fill="url(#badgeGradA)"/>
+  <text x="110" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3310" text-anchor="middle">1</text>
+  <text x="150" y="148" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="800" fill="#5A3310">연장될 경우</text>
+
+  <rect x="90" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="208" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">비수도권은</text>
+  <text x="110" y="228" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">2단계 기준 유지</text>
+
+  <rect x="90" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="283" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">기존 수준의</text>
+  <text x="110" y="303" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">대출 한도 유지</text>
+
+  <rect x="90" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="358" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">연초 계약 예정자</text>
+  <text x="110" y="378" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">영향 적음</text>
+
+  <rect x="90" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="110" y="433" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">다만 가계부채</text>
+  <text x="110" y="453" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">관리 부담은</text>
+  <text x="110" y="473" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#6B3B10">계속 남음</text>
+
+  <!-- Arrow -->
+  <g transform="translate(400,300)">
+    <path d="M -28,-18 L 28,-18 L 28,-34 L 60,0 L 28,34 L 28,18 L -28,18 Z" fill="url(#arrowGrad)" filter="url(#cardShadow)"/>
+  </g>
+
+  <!-- Column B: 종료될 경우 -->
+  <rect x="440" y="90" width="300" height="430" rx="22" fill="url(#colGradB)" filter="url(#cardShadow)"/>
+  <circle cx="490" cy="140" r="26" fill="url(#badgeGradB)"/>
+  <text x="490" y="148" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5A3310" text-anchor="middle">2</text>
+  <text x="530" y="148" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="800" fill="#5A3310">종료될 경우</text>
+
+  <rect x="470" y="180" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="208" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">전국이</text>
+  <text x="490" y="228" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">3단계로 통일</text>
+
+  <rect x="470" y="255" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="283" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">같은 소득이라도</text>
+  <text x="490" y="303" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">대출 한도 축소</text>
+
+  <rect x="470" y="330" width="240" height="60" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="358" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">계약 전 한도</text>
+  <text x="490" y="378" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">재확인 필요</text>
+
+  <rect x="470" y="405" width="240" height="90" rx="14" fill="#FFFFFF" opacity="0.8" filter="url(#cardShadow)"/>
+  <text x="490" y="433" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">가계부채 관리</text>
+  <text x="490" y="453" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">측면에서는</text>
+  <text x="490" y="473" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" fill="#5A3310">기준 강화 효과</text>
+
+  <text x="400" y="565" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#6B3B10" text-anchor="middle">※ 위 구성은 이해를 돕기 위한 예시이며 실제 결정 내용과 다를 수 있습니다</text>
+</svg>

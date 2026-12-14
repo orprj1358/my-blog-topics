@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEAD5"/>
+    </linearGradient>
+    <linearGradient id="cardGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDE9D7"/>
+    </linearGradient>
+    <linearGradient id="cardGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FCE3C8"/>
+    </linearGradient>
+    <linearGradient id="cardGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FBDCBA"/>
+    </linearGradient>
+    <linearGradient id="cardGrad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDEFE0"/>
+    </linearGradient>
+    <linearGradient id="badge1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#C2740C"/>
+    </linearGradient>
+    <linearGradient id="badge2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="badge3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="badge4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#0E7C66"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E08A3C"/>
+      <stop offset="100%" stop-color="#5C2A0A"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5C2A0A" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <!-- header banner -->
+  <rect x="40" y="28" width="720" height="60" rx="18" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="67" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">지방 스트레스DSR 3단계, 반복된 유예</text>
+
+  <!-- connecting line -->
+  <line x1="130" y1="260" x2="670" y2="260" stroke="#E6B07A" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+
+  <!-- Step 1 -->
+  <g transform="translate(50,130)">
+    <rect width="160" height="330" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="80" cy="60" r="34" fill="url(#badge1)"/>
+    <text x="80" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="80" y="130" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">2025.7</text>
+    <text x="80" y="155" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">제도 시행</text>
+    <line x1="30" y1="175" x2="130" y2="175" stroke="#F0C89B" stroke-width="2"/>
+    <text x="80" y="210" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#6B4A2A">지방 주담대</text>
+    <text x="80" y="232" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#6B4A2A">1차 유예 시작</text>
+    <text x="80" y="300" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="600" fill="#C2740C">첫 번째 유예</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(230,130)">
+    <rect width="160" height="330" rx="20" fill="url(#cardGrad2)" filter="url(#cardShadow)"/>
+    <circle cx="80" cy="60" r="34" fill="url(#badge2)"/>
+    <text x="80" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="80" y="130" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">2026년 중</text>
+    <text x="80" y="155" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">추가 연장</text>
+    <line x1="30" y1="175" x2="130" y2="175" stroke="#F3C8A0" stroke-width="2"/>
+    <text x="80" y="210" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#6B4A2A">지방 시장 상황</text>
+    <text x="80" y="232" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#6B4A2A">고려해 재연장</text>
+    <text x="80" y="300" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="600" fill="#C2410C">두 번째 유예</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(410,130)">
+    <rect width="160" height="330" rx="20" fill="url(#cardGrad3)" filter="url(#cardShadow)"/>
+    <circle cx="80" cy="60" r="34" fill="url(#badge3)"/>
+    <text x="80" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="80" y="130" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">2026.12</text>
+    <text x="80" y="155" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">6개월 추가 유예</text>
+    <line x1="30" y1="175" x2="130" y2="175" stroke="#F3B88B" stroke-width="2"/>
+    <text x="80" y="210" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#6B4A2A">지역 무관 신용·</text>
+    <text x="80" y="232" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#6B4A2A">기타대출은 강화 유지</text>
+    <text x="80" y="300" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="600" fill="#9A3412">세 번째 유예(이번)</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(590,130)">
+    <rect width="160" height="330" rx="20" fill="url(#cardGrad4)" filter="url(#cardShadow)"/>
+    <circle cx="80" cy="60" r="34" fill="url(#badge4)"/>
+    <text x="80" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">4</text>
+    <text x="80" y="130" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">2027 상반기</text>
+    <text x="80" y="155" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="700" fill="#5C2A0A">적용 예정</text>
+    <line x1="30" y1="175" x2="130" y2="175" stroke="#9FDCCB" stroke-width="2"/>
+    <text x="80" y="210" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#2C5C50">최종 금리는</text>
+    <text x="80" y="232" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#2C5C50">12월 말 고시 예정</text>
+    <text x="80" y="300" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="600" fill="#0E7C66">다음 갈림길</text>
+  </g>
+
+  <!-- footer note -->
+  <text x="400" y="575" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#8A5A2E">※ 시점·세부 기준은 당국 공식 발표로 다시 한번 확인 필요 (예시 구성)</text>
+</svg>

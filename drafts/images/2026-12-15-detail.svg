@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="pagebg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <filter id="cardshadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="card1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="badge1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="badge2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="badge3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="iconbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pagebg)"/>
+
+  <text x="400" y="62" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="30" font-weight="700" fill="#1e1b4b">오늘, 무엇부터 써볼까</text>
+  <rect x="340" y="80" width="120" height="5" rx="2.5" fill="url(#iconbar)"/>
+
+  <!-- Card 1: 에이닷올 -->
+  <g filter="url(#cardshadow)">
+    <rect x="50" y="130" width="210" height="400" rx="22" fill="url(#card1)"/>
+  </g>
+  <circle cx="155" cy="195" r="32" fill="url(#badge1)"/>
+  <text x="155" y="205" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">1</text>
+  <text x="155" y="260" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="22" font-weight="700" fill="#312e81">에이닷올</text>
+  <text x="155" y="288" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#4338ca">SK텔레콤</text>
+  <rect x="75" y="320" width="160" height="2" fill="#e0e7ff"/>
+  <text x="155" y="360" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">전화·문자로도</text>
+  <text x="155" y="384" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">이용 가능</text>
+  <text x="155" y="430" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">스마트폰이 낯선</text>
+  <text x="155" y="452" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">가족에게 추천</text>
+
+  <!-- Card 2: 톡톡박사 -->
+  <g filter="url(#cardshadow)">
+    <rect x="295" y="130" width="210" height="400" rx="22" fill="url(#card1)"/>
+  </g>
+  <circle cx="400" cy="195" r="32" fill="url(#badge2)"/>
+  <text x="400" y="205" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">2</text>
+  <text x="400" y="260" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="22" font-weight="700" fill="#134e4a">톡톡박사</text>
+  <text x="400" y="288" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#0f766e">카카오</text>
+  <rect x="320" y="320" width="160" height="2" fill="#ccfbf1"/>
+  <text x="400" y="360" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">카카오톡 안에서</text>
+  <text x="400" y="384" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">질문·신청 한 번에</text>
+  <text x="400" y="430" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">카카오톡을 자주</text>
+  <text x="400" y="452" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">쓰는 사람에게 편리</text>
+
+  <!-- Card 3: 이음큐브 -->
+  <g filter="url(#cardshadow)">
+    <rect x="540" y="130" width="210" height="400" rx="22" fill="url(#card1)"/>
+  </g>
+  <circle cx="645" cy="195" r="32" fill="url(#badge3)"/>
+  <text x="645" y="205" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">3</text>
+  <text x="645" y="260" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="22" font-weight="700" fill="#164e63">이음큐브</text>
+  <text x="645" y="288" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#0e7490">KT</text>
+  <rect x="565" y="320" width="160" height="2" fill="#cffafe"/>
+  <text x="645" y="360" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">쇼핑·생활 서비스와</text>
+  <text x="645" y="384" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">바로 연결</text>
+  <text x="645" y="430" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">평소 쓰는 생활</text>
+  <text x="645" y="452" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">서비스 기준으로 선택</text>
+
+  <text x="400" y="568" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#475569">※ 세부 기능·제공 범위는 각 사 공지사항에서 확인하세요</text>
+</svg>

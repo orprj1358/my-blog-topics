@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#164e63"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="1200" height="630" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="930" cy="150" r="260" fill="url(#glow1)"/>
+    <circle cx="160" cy="520" r="240" fill="url(#glow2)"/>
+
+    <!-- decorative network / chip motif, right side -->
+    <g opacity="0.9">
+      <rect x="860" y="360" width="150" height="150" rx="24" fill="none" stroke="url(#chip)" stroke-width="3" opacity="0.7"/>
+      <rect x="895" y="395" width="80" height="80" rx="14" fill="url(#chip)" opacity="0.85"/>
+      <g stroke="url(#chip)" stroke-width="2.5" opacity="0.8">
+        <line x1="935" y1="360" x2="935" y2="335"/>
+        <line x1="935" y1="510" x2="935" y2="535"/>
+        <line x1="860" y1="435" x2="835" y2="435"/>
+        <line x1="1010" y1="435" x2="1035" y2="435"/>
+      </g>
+      <circle cx="935" cy="325" r="8" fill="#a5f3fc"/>
+      <circle cx="935" cy="545" r="8" fill="#a5f3fc"/>
+      <circle cx="825" cy="435" r="8" fill="#a5f3fc"/>
+      <circle cx="1045" cy="435" r="8" fill="#a5f3fc"/>
+    </g>
+
+    <g opacity="0.55">
+      <circle cx="1060" cy="200" r="10" fill="#5eead4"/>
+      <circle cx="1105" cy="260" r="6" fill="#a5f3fc"/>
+      <circle cx="1000" cy="150" r="5" fill="#a5f3fc"/>
+      <line x1="1060" y1="200" x2="1105" y2="260" stroke="#5eead4" stroke-width="2"/>
+      <line x1="1060" y1="200" x2="1000" y2="150" stroke="#5eead4" stroke-width="2"/>
+    </g>
+
+    <!-- text -->
+    <text x="90" y="260" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="58" font-weight="700" fill="#ffffff">오늘, 모두의 AI가</text>
+    <text x="90" y="335" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="58" font-weight="700" fill="#ffffff">전 국민에게 열린다</text>
+    <text x="92" y="400" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="400" fill="#e0f2fe" opacity="0.9">에이닷올 · 톡톡박사 · 이음큐브, 동시 출시</text>
+
+    <rect x="90" y="440" width="86" height="6" rx="3" fill="#5eead4"/>
+  </g>
+</svg>

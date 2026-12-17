@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCEBFF"/>
+      <stop offset="55%" stop-color="#4A7FD6"/>
+      <stop offset="100%" stop-color="#122B5C"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9FC4FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9FC4FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="houseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#8FB6F2"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2F8FF"/>
+      <stop offset="100%" stop-color="#C7DCFA"/>
+    </linearGradient>
+    <clipPath id="roundedCanvas">
+      <rect x="0" y="0" width="1200" height="630" rx="36"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedCanvas)">
+    <rect x="0" y="0" width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="990" cy="130" r="260" fill="url(#glow1)"/>
+    <circle cx="150" cy="530" r="220" fill="url(#glow2)"/>
+
+    <!-- decorative geometric icons: house / calendar / coin -->
+    <g opacity="0.95">
+      <circle cx="975" cy="470" r="95" fill="url(#houseGrad)"/>
+      <path d="M 925,460 L 975,415 L 1025,460 Z" fill="#163A73"/>
+      <rect x="945" y="460" width="60" height="48" rx="4" fill="#163A73"/>
+      <rect x="965" y="472" width="20" height="36" rx="2" fill="#EAF3FF"/>
+    </g>
+    <g opacity="0.85">
+      <circle cx="1090" cy="300" r="46" fill="#F2F8FF"/>
+      <circle cx="1090" cy="300" r="30" fill="none" stroke="#163A73" stroke-width="4"/>
+      <line x1="1090" y1="300" x2="1090" y2="285" stroke="#163A73" stroke-width="4" stroke-linecap="round"/>
+      <line x1="1090" y1="300" x2="1100" y2="306" stroke="#163A73" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g opacity="0.8">
+      <rect x="760" y="430" width="66" height="50" rx="10" fill="#F2F8FF"/>
+      <rect x="772" y="446" width="42" height="8" rx="4" fill="#2E5FA8"/>
+      <rect x="772" y="460" width="28" height="8" rx="4" fill="#2E5FA8"/>
+    </g>
+
+    <!-- title text -->
+    <text x="90" y="235" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="50" font-weight="800" fill="#0D2850">연말 전에 챙겨야 할</text>
+    <text x="90" y="305" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="50" font-weight="800" fill="#0D2850">1주택자 보유세·양도세</text>
+    <text x="90" y="375" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="50" font-weight="800" fill="#0D2850">특례 체크리스트</text>
+
+    <rect x="92" y="405" width="230" height="14" rx="7" fill="#F2F8FF" opacity="0.9"/>
+    <text x="92" y="475" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="26" font-weight="500" fill="#1C4A86">종부세 합산배제부터 양도세 비과세까지</text>
+  </g>
+</svg>

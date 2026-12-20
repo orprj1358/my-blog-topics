@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAF9F6"/>
+      <stop offset="100%" stop-color="#E7E6FA"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F7A86"/>
+      <stop offset="100%" stop-color="#4B3E9E"/>
+    </linearGradient>
+    <linearGradient id="cardGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CFF2EC"/>
+    </linearGradient>
+    <linearGradient id="cardGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DAD4FA"/>
+    </linearGradient>
+    <linearGradient id="badgeNumA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFF3EA"/>
+      <stop offset="100%" stop-color="#1C6E78"/>
+    </linearGradient>
+    <linearGradient id="badgeNumB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D9D2FF"/>
+      <stop offset="100%" stop-color="#4B3E9E"/>
+    </linearGradient>
+    <linearGradient id="stepGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C9E9FF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#141238" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#pageBg)"/>
+
+  <!-- header -->
+  <rect x="40" y="28" width="720" height="58" rx="18" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="65" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">2026년 연초 vs 연말, AI 서비스의 무게중심 이동</text>
+
+  <!-- comparison columns -->
+  <g transform="translate(60,110)">
+    <rect width="330" height="280" rx="20" fill="url(#cardGradA)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="48" r="26" fill="url(#badgeNumA)"/>
+    <text x="48" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#123B44">1</text>
+    <text x="90" y="56" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="17" font-weight="800" fill="#123B44">연초: 챗봇형 AI</text>
+    <text x="30" y="106" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">질문하면 답하는</text>
+    <text x="30" y="128" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">한 번의 주고받기 중심</text>
+    <text x="30" y="166" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="700" fill="#1C6E78">특징</text>
+    <text x="30" y="190" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">사람이 매 단계 지시</text>
+    <text x="30" y="212" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">검색·요약 위주 활용</text>
+    <text x="30" y="250" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="700" fill="#1C6E78">대표 경험</text>
+    <text x="30" y="274" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">"이거 설명해줘" 수준</text>
+  </g>
+
+  <g transform="translate(410,110)">
+    <rect width="330" height="280" rx="20" fill="url(#cardGradB)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="48" r="26" fill="url(#badgeNumB)"/>
+    <text x="48" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#2A2066">2</text>
+    <text x="90" y="56" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="17" font-weight="800" fill="#2A2066">연말: 에이전트형 AI</text>
+    <text x="30" y="106" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">여러 단계를 스스로</text>
+    <text x="30" y="128" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">쪼개어 이어가는 작업 중심</text>
+    <text x="30" y="166" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="700" fill="#4B3E9E">특징</text>
+    <text x="30" y="190" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">AI가 중간 과정 자율 수행</text>
+    <text x="30" y="212" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">일상 앱 속에 자연스레 통합</text>
+    <text x="30" y="250" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" font-weight="700" fill="#4B3E9E">대표 경험</text>
+    <text x="30" y="274" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">"이거 대신 처리해줘" 수준</text>
+  </g>
+
+  <!-- arrow between columns -->
+  <path d="M 404,250 L 396,250" stroke="#4B3E9E" stroke-width="0" opacity="0"/>
+  <g transform="translate(400,240)">
+    <path d="M -15,10 L 15,10 L 15,0 L 30,20 L 15,40 L 15,30 L -15,30 Z" fill="url(#badgeNumB)" filter="url(#cardShadow)"/>
+  </g>
+
+  <!-- 2027 outlook step row -->
+  <g transform="translate(60,420)">
+    <rect width="680" height="150" rx="20" fill="url(#stepGrad)" filter="url(#cardShadow)"/>
+    <text x="30" y="40" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" font-weight="800" fill="#123B44">2027년 지켜볼 지점</text>
+
+    <circle cx="70" cy="90" r="22" fill="url(#badgeNumA)"/>
+    <text x="70" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#123B44">A</text>
+    <text x="70" y="132" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" fill="#1C6E78">결과 신뢰도</text>
+
+    <circle cx="230" cy="90" r="22" fill="url(#badgeNumB)"/>
+    <text x="230" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#2A2066">B</text>
+    <text x="230" y="132" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" fill="#4B3E9E">온디바이스 처리</text>
+
+    <circle cx="390" cy="90" r="22" fill="url(#badgeNumA)"/>
+    <text x="390" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#123B44">C</text>
+    <text x="390" y="132" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" fill="#1C6E78">서비스 간 연결</text>
+
+    <circle cx="550" cy="90" r="22" fill="url(#badgeNumB)"/>
+    <text x="550" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#2A2066">D</text>
+    <text x="550" y="132" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="12" fill="#4B3E9E">사람의 최종 확인</text>
+  </g>
+
+  <!-- footer note -->
+  <text x="400" y="618" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4A4470">※ 한 해의 흐름을 도식화한 예시이며, 구체적 서비스명·수치는 다룬 적 없음</text>
+</svg>

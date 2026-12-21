@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3FC"/>
+      <stop offset="100%" stop-color="#E6F6F2"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1C4E78"/>
+      <stop offset="100%" stop-color="#2E8E7E"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFB"/>
+    </linearGradient>
+    <linearGradient id="badgeBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFE6FB"/>
+      <stop offset="100%" stop-color="#1C4E78"/>
+    </linearGradient>
+    <linearGradient id="badgeTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFF0E6"/>
+      <stop offset="100%" stop-color="#1C6E78"/>
+    </linearGradient>
+    <linearGradient id="badgeGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE9B3"/>
+      <stop offset="100%" stop-color="#C98A1F"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0E1C3A" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#pageBg)"/>
+
+  <!-- header -->
+  <rect x="40" y="28" width="720" height="58" rx="18" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="65" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">무주택자가 챙길 연말정산 주택 공제 3가지</text>
+
+  <!-- card 1 -->
+  <g transform="translate(40,108)">
+    <rect width="720" height="140" rx="20" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+    <circle cx="56" cy="70" r="30" fill="url(#badgeBlue)"/>
+    <text x="56" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="800" fill="#0E2E48">1</text>
+    <path d="M 128,78 L 148,60 L 168,78 L 168,98 L 128,98 Z" fill="#1C4E78"/>
+    <rect x="142" y="82" width="12" height="16" rx="1" fill="#CFE6FB"/>
+    <text x="196" y="62" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="19" font-weight="800" fill="#123B55">월세 세액공제</text>
+    <text x="196" y="92" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#2E5C8E">무주택 세대주가 낸 월세액 일부를</text>
+    <text x="196" y="114" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#2E5C8E">세액에서 직접 공제 — 요건은 매년 확인 필요</text>
+  </g>
+
+  <!-- card 2 -->
+  <g transform="translate(40,260)">
+    <rect width="720" height="140" rx="20" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+    <circle cx="56" cy="70" r="30" fill="url(#badgeTeal)"/>
+    <text x="56" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="800" fill="#123B44">2</text>
+    <circle cx="148" cy="78" r="20" fill="#1C6E78"/>
+    <rect x="140" y="68" width="16" height="20" rx="2" fill="#BFF0E6"/>
+    <circle cx="148" cy="64" r="3" fill="#BFF0E6"/>
+    <text x="196" y="62" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="19" font-weight="800" fill="#123B44">주택청약종합저축 소득공제</text>
+    <text x="196" y="92" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#1C6E78">무주택 세대주가 청약통장에 납입한 금액,</text>
+    <text x="196" y="114" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#1C6E78">한도 안에서 소득공제 대상이 될 수 있음</text>
+  </g>
+
+  <!-- card 3 -->
+  <g transform="translate(40,412)">
+    <rect width="720" height="140" rx="20" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+    <circle cx="56" cy="70" r="30" fill="url(#badgeGold)"/>
+    <text x="56" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="800" fill="#7A4E0A">3</text>
+    <rect x="130" y="56" width="40" height="44" rx="4" fill="#C98A1F"/>
+    <rect x="138" y="66" width="24" height="4" rx="2" fill="#FFE9B3"/>
+    <rect x="138" y="76" width="24" height="4" rx="2" fill="#FFE9B3"/>
+    <rect x="138" y="86" width="16" height="4" rx="2" fill="#FFE9B3"/>
+    <text x="196" y="62" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="19" font-weight="800" fill="#7A4E0A">전세자금대출 원리금상환 소득공제</text>
+    <text x="196" y="92" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#9C6A17">전세대출 원리금 상환액의 일부 공제,</text>
+    <text x="196" y="114" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="14" fill="#9C6A17">대출 기관·종류별 대상 여부 확인이 우선</text>
+  </g>
+
+  <!-- footer note -->
+  <text x="400" y="600" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#3A4A66">※ 공제 항목을 정리한 예시 도식이며, 구체적 한도·금액은 다루지 않음</text>
+</svg>

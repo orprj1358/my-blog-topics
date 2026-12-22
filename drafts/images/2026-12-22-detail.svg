@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAF9F6"/>
+      <stop offset="100%" stop-color="#E7E6FA"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F7A86"/>
+      <stop offset="100%" stop-color="#4B3E9E"/>
+    </linearGradient>
+    <linearGradient id="cardGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CFF2EC"/>
+    </linearGradient>
+    <linearGradient id="cardGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DAD4FA"/>
+    </linearGradient>
+    <linearGradient id="badgeNum1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFF3EA"/>
+      <stop offset="100%" stop-color="#1C6E78"/>
+    </linearGradient>
+    <linearGradient id="badgeNum2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D9D2FF"/>
+      <stop offset="100%" stop-color="#4B3E9E"/>
+    </linearGradient>
+    <linearGradient id="warnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD9C9"/>
+      <stop offset="100%" stop-color="#B2492B"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#141238" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#pageBg)"/>
+
+  <!-- header -->
+  <rect x="40" y="28" width="720" height="58" rx="18" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="65" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">급한 송금 전화, 끊지 말고 이렇게 확인하세요</text>
+
+  <!-- step 1 -->
+  <g transform="translate(60,110)">
+    <rect width="330" height="150" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="44" r="26" fill="url(#badgeNum1)"/>
+    <text x="48" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#123B44">1</text>
+    <text x="90" y="52" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="800" fill="#123B44">일단 전화를 끊는다</text>
+    <text x="30" y="96" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">목소리가 똑같아도 그 자리에서</text>
+    <text x="30" y="118" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">바로 송금·이체하지 않는다</text>
+  </g>
+
+  <!-- step 2 -->
+  <g transform="translate(410,110)">
+    <rect width="330" height="150" rx="20" fill="url(#cardGrad2)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="44" r="26" fill="url(#badgeNum2)"/>
+    <text x="48" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#2A2066">2</text>
+    <text x="90" y="52" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="800" fill="#2A2066">알던 번호로 직접 재확인</text>
+    <text x="30" y="96" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">걸려온 번호가 아니라 평소 저장된</text>
+    <text x="30" y="118" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">번호로 내가 직접 다시 건다</text>
+  </g>
+
+  <!-- step 3 -->
+  <g transform="translate(60,280)">
+    <rect width="330" height="150" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="44" r="26" fill="url(#badgeNum1)"/>
+    <text x="48" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#123B44">3</text>
+    <text x="90" y="52" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="800" fill="#123B44">영상통화·암호 질문 활용</text>
+    <text x="30" y="96" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">가족만 아는 사실을 물어보거나</text>
+    <text x="30" y="118" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#1C6E78">영상통화로 얼굴까지 확인한다</text>
+  </g>
+
+  <!-- step 4 -->
+  <g transform="translate(410,280)">
+    <rect width="330" height="150" rx="20" fill="url(#cardGrad2)" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="44" r="26" fill="url(#badgeNum2)"/>
+    <text x="48" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#2A2066">4</text>
+    <text x="90" y="52" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="16" font-weight="800" fill="#2A2066">의심되면 신고·상담</text>
+    <text x="30" y="96" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">경찰이나 금융회사 공식 창구에</text>
+    <text x="30" y="118" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4B3E9E">먼저 확인하고 움직인다</text>
+  </g>
+
+  <!-- warning banner -->
+  <g transform="translate(60,450)">
+    <rect width="680" height="130" rx="20" fill="url(#warnGrad)" filter="url(#cardShadow)"/>
+    <circle cx="56" cy="65" r="28" fill="#FFFFFF" opacity="0.85"/>
+    <rect x="51" y="46" width="10" height="22" rx="4" fill="#B2492B"/>
+    <circle cx="56" cy="80" r="5" fill="#B2492B"/>
+    <text x="100" y="52" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="15" font-weight="800" fill="#5A2112">특히 연말연시에 더 주의하세요</text>
+    <text x="100" y="80" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#5A2112">경조사·송금 수요가 느는 시기,</text>
+    <text x="100" y="102" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#5A2112">사기범들도 이 틈을 노립니다</text>
+  </g>
+
+  <!-- footer note -->
+  <text x="400" y="618" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="13" fill="#4A4470">※ 대응 절차를 도식화한 예시이며, 구체적 피해 사례·수치는 다루지 않음</text>
+</svg>

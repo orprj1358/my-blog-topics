@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1EEFF"/>
+      <stop offset="100%" stop-color="#E4F7F3"/>
+    </linearGradient>
+    <linearGradient id="cardGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDEBFF"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9B8CFF"/>
+      <stop offset="100%" stop-color="#4B3E9E"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7FE0D6"/>
+      <stop offset="100%" stop-color="#4B3E9E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2A2066" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="56" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="28" font-weight="800" fill="#2A2066" text-anchor="middle">에이전틱 커머스, 작동 흐름 한눈에 보기</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(60,110)">
+    <rect x="0" y="0" width="300" height="150" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="40" cy="40" r="26" fill="url(#badgeGrad)"/>
+    <text x="40" y="49" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="80" y="36" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#2A2066">조건 입력</text>
+    <text x="24" y="90" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">원하는 상품·가격대·</text>
+    <text x="24" y="114" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">조건을 AI에게 설정</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(440,110)">
+    <rect x="0" y="0" width="300" height="150" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="40" cy="40" r="26" fill="url(#badgeGrad)"/>
+    <text x="40" y="49" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="80" y="36" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#2A2066">자동 비교·탐색</text>
+    <text x="24" y="90" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">여러 쇼핑몰을 돌며</text>
+    <text x="24" y="114" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">조건에 맞는 상품 탐색</text>
+  </g>
+
+  <!-- arrow 1->2 -->
+  <path d="M 362 185 L 436 185" stroke="url(#arrowGrad)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 420 172 L 438 185 L 420 198" fill="none" stroke="url(#arrowGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(60,320)">
+    <rect x="0" y="0" width="300" height="150" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="40" cy="40" r="26" fill="url(#badgeGrad)"/>
+    <text x="40" y="49" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="80" y="36" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#2A2066">결제 전 승인 요청</text>
+    <text x="24" y="90" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">한도·내역을 확인하는</text>
+    <text x="24" y="114" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">사용자 승인 단계</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(440,320)">
+    <rect x="0" y="0" width="300" height="150" rx="20" fill="url(#cardGrad1)" filter="url(#cardShadow)"/>
+    <circle cx="40" cy="40" r="26" fill="url(#badgeGrad)"/>
+    <text x="40" y="49" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="80" y="36" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#2A2066">자동 주문 완료</text>
+    <text x="24" y="90" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">승인된 범위 내에서</text>
+    <text x="24" y="114" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#4A4470">AI가 주문·결제 실행</text>
+  </g>
+
+  <!-- arrow 3->4 -->
+  <path d="M 362 395 L 436 395" stroke="url(#arrowGrad)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 420 382 L 438 395 L 420 408" fill="none" stroke="url(#arrowGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- arrow 2->3 (down, left side) -->
+  <path d="M 590 262 L 590 290 L 210 290 L 210 318" stroke="url(#arrowGrad)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 197 302 L 210 320 L 223 302" fill="none" stroke="url(#arrowGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- footer note -->
+  <rect x="60" y="510" width="680" height="54" rx="16" fill="#FFFFFF" filter="url(#cardShadow)" opacity="0.9"/>
+  <circle cx="98" cy="537" r="16" fill="url(#badgeGrad)"/>
+  <text x="98" y="543" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="128" y="543" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" fill="#2A2066">핵심은 3단계: 승인 없이 바로 결제되는 구조인지 꼭 확인하세요</text>
+</svg>

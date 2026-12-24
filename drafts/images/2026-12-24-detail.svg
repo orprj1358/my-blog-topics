@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EA"/>
+      <stop offset="100%" stop-color="#FFE7C7"/>
+    </linearGradient>
+    <linearGradient id="cardFill1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFEFDC"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC77A"/>
+      <stop offset="100%" stop-color="#C96B1C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5E2E08" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="56" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="28" font-weight="800" fill="#5E2E08" text-anchor="middle">대환대출 갈아타기 전, 4가지 체크포인트</text>
+  <rect x="320" y="72" width="160" height="6" rx="3" fill="#C96B1C" opacity="0.7"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(60,108)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="96" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="50" cy="48" r="28" fill="url(#badgeGrad)"/>
+    <text x="50" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#4A2608" text-anchor="middle">1</text>
+    <text x="100" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#4A2608">중도상환수수료부터 확인</text>
+    <text x="100" y="68" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">기존 대출을 중도에 갚을 때 내는 수수료가 절감 이자보다 클 수 있음</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(60,220)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="96" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="50" cy="48" r="28" fill="url(#badgeGrad)"/>
+    <text x="50" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#4A2608" text-anchor="middle">2</text>
+    <text x="100" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#4A2608">광고 속 최저금리는 우대조건</text>
+    <text x="100" y="68" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">신용·소득 조건이 가장 좋을 때 적용되는 금리로, 실제 적용 금리는 다를 수 있음</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(60,332)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="96" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="50" cy="48" r="28" fill="url(#badgeGrad)"/>
+    <text x="50" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#4A2608" text-anchor="middle">3</text>
+    <text x="100" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#4A2608">한꺼번에 여러 곳 조회는 주의</text>
+    <text x="100" y="68" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">단기간 다수 신용조회는 일시적으로 신용점수에 영향을 줄 수 있음</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(60,444)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="96" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="50" cy="48" r="28" fill="url(#badgeGrad)"/>
+    <text x="50" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#4A2608" text-anchor="middle">4</text>
+    <text x="100" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#4A2608">상환 방식·기간도 함께 비교</text>
+    <text x="100" y="68" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">금리 숫자만이 아니라 상환 방식과 대출 기간까지 같이 따져봐야 함</text>
+  </g>
+
+  <text x="400" y="580" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#A06A32" text-anchor="middle">※ 수치는 예시이며 실제 조건은 금융회사·상품별로 다릅니다</text>
+</svg>

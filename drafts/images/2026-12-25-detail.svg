@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EA"/>
+      <stop offset="100%" stop-color="#FFE7C7"/>
+    </linearGradient>
+    <linearGradient id="cardFillL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF0DC"/>
+    </linearGradient>
+    <linearGradient id="cardFillR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE9D2"/>
+    </linearGradient>
+    <linearGradient id="badgeGradL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC77A"/>
+      <stop offset="100%" stop-color="#C96B1C"/>
+    </linearGradient>
+    <linearGradient id="badgeGradR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB15C"/>
+      <stop offset="100%" stop-color="#A85716"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5E2E08" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="52" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="27" font-weight="800" fill="#5E2E08" text-anchor="middle">연말정산 전 확인할 대출 이자 공제, 무엇이 다를까</text>
+  <rect x="300" y="68" width="200" height="6" rx="3" fill="#C96B1C" opacity="0.7"/>
+
+  <!-- Left column: 주택담보대출 -->
+  <g transform="translate(40,96)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="340" height="470" rx="22" fill="url(#cardFillL)"/>
+  </g>
+  <g transform="translate(40,96)">
+    <circle cx="48" cy="46" r="26" fill="url(#badgeGradL)"/>
+    <path d="M 36,48 L 36,38 L 48,28 L 60,38 L 60,48 L 54,48 L 54,58 L 42,58 L 42,48 Z" fill="#4A2608"/>
+    <text x="88" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#4A2608">주택담보대출</text>
+    <text x="88" y="62" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#8A5A2A">장기주택저당차입금 이자상환액</text>
+
+    <line x1="22" y1="92" x2="318" y2="92" stroke="#F1D2A6" stroke-width="2"/>
+
+    <circle cx="34" cy="126" r="13" fill="#E3A25A"/>
+    <text x="34" y="131" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">1</text>
+    <text x="58" y="131" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">무주택·1주택 세대주 요건 확인</text>
+
+    <circle cx="34" cy="168" r="13" fill="#E3A25A"/>
+    <text x="34" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">2</text>
+    <text x="58" y="173" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">주택 규모·기준시가 요건 확인</text>
+
+    <circle cx="34" cy="210" r="13" fill="#E3A25A"/>
+    <text x="34" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">3</text>
+    <text x="58" y="215" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">상환 기간·상환 방식에 따라</text>
+    <text x="58" y="233" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">공제 한도가 달라짐</text>
+
+    <circle cx="34" cy="268" r="13" fill="#E3A25A"/>
+    <text x="34" y="273" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">4</text>
+    <text x="58" y="273" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">약정서·은행 확인서로</text>
+    <text x="58" y="291" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">대상 여부 재확인 필요</text>
+
+    <rect x="22" y="400" width="296" height="48" rx="14" fill="#FFF0DC"/>
+    <text x="170" y="429" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#7A4A1E" text-anchor="middle">세부 조건이 까다로운 만큼 꼼꼼히 확인</text>
+  </g>
+
+  <!-- Right column: 전세자금대출 -->
+  <g transform="translate(420,96)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="340" height="470" rx="22" fill="url(#cardFillR)"/>
+  </g>
+  <g transform="translate(420,96)">
+    <circle cx="48" cy="46" r="26" fill="url(#badgeGradR)"/>
+    <path d="M 36,38 L 60,38 L 60,54 L 52,54 L 52,46 L 44,46 L 44,54 L 36,54 Z" fill="#4A2608"/>
+    <circle cx="48" cy="33" r="6" fill="#4A2608"/>
+    <text x="88" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#4A2608">전세자금대출</text>
+    <text x="88" y="62" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#8A5A2A">주택임차차입금 원리금상환액</text>
+
+    <line x1="22" y1="92" x2="318" y2="92" stroke="#F1C79A" stroke-width="2"/>
+
+    <circle cx="34" cy="126" r="13" fill="#D98F3B"/>
+    <text x="34" y="131" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">1</text>
+    <text x="58" y="131" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">무주택 세대주 요건 확인</text>
+
+    <circle cx="34" cy="168" r="13" fill="#D98F3B"/>
+    <text x="34" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">2</text>
+    <text x="58" y="173" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">일정 규모 이하 주택 거주 요건</text>
+
+    <circle cx="34" cy="210" r="13" fill="#D98F3B"/>
+    <text x="34" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">3</text>
+    <text x="58" y="215" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">대환·갈아탄 대출은 자동 반영</text>
+    <text x="58" y="233" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">안 될 수 있어 직접 확인 필요</text>
+
+    <circle cx="34" cy="268" r="13" fill="#D98F3B"/>
+    <text x="34" y="273" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFF8EC" text-anchor="middle">4</text>
+    <text x="58" y="273" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">공제 한도·비율은 상품·조건별로</text>
+    <text x="58" y="291" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5E2E08">다르게 적용됨</text>
+
+    <rect x="22" y="400" width="296" height="48" rx="14" fill="#FFEBD3"/>
+    <text x="170" y="429" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#7A4A1E" text-anchor="middle">간소화 서비스 자동 반영 여부 재확인</text>
+  </g>
+
+  <text x="400" y="590" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#A06A32" text-anchor="middle">※ 공제 요건·한도는 예시이며 실제 적용 여부는 개인 상황에 따라 다릅니다</text>
+</svg>

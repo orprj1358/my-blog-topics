@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EEF6FF"/>
+      <stop offset="100%" stop-color="#CFE4FB"/>
+    </linearGradient>
+    <linearGradient id="cardFillL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E3EFFC"/>
+    </linearGradient>
+    <linearGradient id="cardFillR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEAFA"/>
+    </linearGradient>
+    <linearGradient id="badgeGradL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8FC6FF"/>
+      <stop offset="100%" stop-color="#2A5D91"/>
+    </linearGradient>
+    <linearGradient id="badgeGradR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6FB0EE"/>
+      <stop offset="100%" stop-color="#15406B"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0B2A4A" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="52" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="25" font-weight="800" fill="#0B2A4A" text-anchor="middle">공시가격 발표 전, 보유세 체크포인트 두 가지</text>
+  <rect x="300" y="68" width="200" height="6" rx="3" fill="#2A5D91" opacity="0.7"/>
+
+  <!-- Left column: 재산세 -->
+  <g transform="translate(40,96)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="340" height="470" rx="22" fill="url(#cardFillL)"/>
+  </g>
+  <g transform="translate(40,96)">
+    <circle cx="48" cy="46" r="26" fill="url(#badgeGradL)"/>
+    <path d="M 36,48 L 36,38 L 48,28 L 60,38 L 60,48 L 54,48 L 54,58 L 42,58 L 42,48 Z" fill="#0B2A4A"/>
+    <text x="88" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#0B2A4A">재산세</text>
+    <text x="88" y="62" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A5D91">모든 주택 보유자에게 부과</text>
+
+    <line x1="22" y1="92" x2="318" y2="92" stroke="#BBD7F3" stroke-width="2"/>
+
+    <circle cx="34" cy="126" r="13" fill="#5B9BD5"/>
+    <text x="34" y="131" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">1</text>
+    <text x="58" y="131" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">공시가격 상승폭 먼저 확인</text>
+
+    <circle cx="34" cy="168" r="13" fill="#5B9BD5"/>
+    <text x="34" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">2</text>
+    <text x="58" y="173" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">공정시장가액비율 적용 여부</text>
+
+    <circle cx="34" cy="210" r="13" fill="#5B9BD5"/>
+    <text x="34" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">3</text>
+    <text x="58" y="215" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">1주택자 세액공제·감면</text>
+    <text x="58" y="233" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">요건 해당 여부</text>
+
+    <circle cx="34" cy="268" r="13" fill="#5B9BD5"/>
+    <text x="34" y="273" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">4</text>
+    <text x="58" y="273" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">분할납부·납부유예</text>
+    <text x="58" y="291" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">제도 활용 가능 여부</text>
+
+    <rect x="22" y="400" width="296" height="48" rx="14" fill="#E3EFFC"/>
+    <text x="170" y="429" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#15406B" text-anchor="middle">매년 7월·9월 나눠 고지됨</text>
+  </g>
+
+  <!-- Right column: 종합부동산세 -->
+  <g transform="translate(420,96)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="340" height="470" rx="22" fill="url(#cardFillR)"/>
+  </g>
+  <g transform="translate(420,96)">
+    <circle cx="48" cy="46" r="26" fill="url(#badgeGradR)"/>
+    <path d="M 34,32 L 62,32 L 62,56 L 34,56 Z M 40,38 L 56,38 M 40,44 L 56,44 M 40,50 L 50,50" stroke="#0B2A4A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="88" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#0B2A4A">종합부동산세</text>
+    <text x="88" y="62" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A5D91">일정 기준 초과 보유자 대상</text>
+
+    <line x1="22" y1="92" x2="318" y2="92" stroke="#B9D4F2" stroke-width="2"/>
+
+    <circle cx="34" cy="126" r="13" fill="#3D7CBF"/>
+    <text x="34" y="131" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">1</text>
+    <text x="58" y="131" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">공시가격 합산 기준 초과 여부</text>
+
+    <circle cx="34" cy="168" r="13" fill="#3D7CBF"/>
+    <text x="34" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">2</text>
+    <text x="58" y="173" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">1세대 1주택 추가 공제 여부</text>
+
+    <circle cx="34" cy="210" r="13" fill="#3D7CBF"/>
+    <text x="34" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">3</text>
+    <text x="58" y="215" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">신규로 대상에 포함됐는지</text>
+    <text x="58" y="233" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">여부 확인</text>
+
+    <circle cx="34" cy="268" r="13" fill="#3D7CBF"/>
+    <text x="34" y="273" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#F5FAFF" text-anchor="middle">4</text>
+    <text x="58" y="273" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">발표 후 이의신청(의견제출)</text>
+    <text x="58" y="291" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#15406B">기간 놓치지 않기</text>
+
+    <rect x="22" y="400" width="296" height="48" rx="14" fill="#DCEAFA"/>
+    <text x="170" y="429" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#15406B" text-anchor="middle">매년 12월에 고지·납부</text>
+  </g>
+
+  <text x="400" y="590" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#3D6EA0" text-anchor="middle">※ 세부 기준·절차는 예시이며 실제 적용 여부는 공시가격 발표 및 개인 상황에 따라 다릅니다</text>
+</svg>

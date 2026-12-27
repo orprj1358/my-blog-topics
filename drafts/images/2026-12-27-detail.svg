@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#312e81" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="24" fill="url(#pageBg)"/>
+
+  <text x="400" y="62" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="28" font-weight="700" fill="#312e81">AI 투자 상담, 실행 전 4단계 체크</text>
+  <text x="400" y="92" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#6366f1" opacity="0.85">그대로 따르기 전에 이 순서로 한 번 더 확인하세요</text>
+
+  <!-- 4 step cards -->
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <!-- step 1 -->
+    <g transform="translate(90,150)">
+      <rect x="0" y="0" width="140" height="190" rx="18" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+      <circle cx="70" cy="-6" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+      <text x="70" y="2" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+      <text x="70" y="60" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">근거 데이터</text>
+      <text x="70" y="86" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">확인하기</text>
+      <text x="70" y="120" text-anchor="middle" font-size="12.5" fill="#64748b">어떤 정보로 답을</text>
+      <text x="70" y="140" text-anchor="middle" font-size="12.5" fill="#64748b">내놓는지 살펴보기</text>
+    </g>
+
+    <!-- arrow 1 -->
+    <path d="M 234 245 L 246 245" stroke="url(#arrowGrad)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 236 L 250 245 L 240 254" fill="none" stroke="url(#arrowGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- step 2 -->
+    <g transform="translate(250,150)">
+      <rect x="0" y="0" width="140" height="190" rx="18" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+      <circle cx="70" cy="-6" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+      <text x="70" y="2" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+      <text x="70" y="60" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">등록 여부</text>
+      <text x="70" y="86" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">확인하기</text>
+      <text x="70" y="120" text-anchor="middle" font-size="12.5" fill="#64748b">정식 투자상담</text>
+      <text x="70" y="140" text-anchor="middle" font-size="12.5" fill="#64748b">서비스인지 확인</text>
+    </g>
+
+    <!-- arrow 2 -->
+    <path d="M 394 245 L 406 245" stroke="url(#arrowGrad)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 400 236 L 410 245 L 400 254" fill="none" stroke="url(#arrowGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- step 3 -->
+    <g transform="translate(410,150)">
+      <rect x="0" y="0" width="140" height="190" rx="18" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+      <circle cx="70" cy="-6" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+      <text x="70" y="2" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+      <text x="70" y="60" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">조건</text>
+      <text x="70" y="86" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">재확인하기</text>
+      <text x="70" y="120" text-anchor="middle" font-size="12.5" fill="#64748b">수수료·원금손실</text>
+      <text x="70" y="140" text-anchor="middle" font-size="12.5" fill="#64748b">가능성 직접 점검</text>
+    </g>
+
+    <!-- arrow 3 -->
+    <path d="M 554 245 L 566 245" stroke="url(#arrowGrad)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 560 236 L 570 245 L 560 254" fill="none" stroke="url(#arrowGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- step 4 -->
+    <g transform="translate(570,150)">
+      <rect x="0" y="0" width="140" height="190" rx="18" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+      <circle cx="70" cy="-6" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+      <text x="70" y="2" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">4</text>
+      <text x="70" y="60" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">전문가와</text>
+      <text x="70" y="86" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">교차확인</text>
+      <text x="70" y="120" text-anchor="middle" font-size="12.5" fill="#64748b">큰 금액은 소액</text>
+      <text x="70" y="140" text-anchor="middle" font-size="12.5" fill="#64748b">테스트 후 결정</text>
+    </g>
+  </g>
+
+  <rect x="90" y="400" width="620" height="130" rx="20" fill="url(#cardGrad)" filter="url(#cardShadow)"/>
+  <circle cx="140" cy="465" r="22" fill="url(#badgeGrad)"/>
+  <text x="140" y="472" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">!</text>
+  <text x="180" y="452" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" font-weight="700" fill="#312e81">최종 판단은 여전히 사람의 몫</text>
+  <text x="180" y="480" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569">AI는 좋은 참고 도구이지만, 중요한 결정 앞에서는</text>
+  <text x="180" y="502" font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569">꼭 한 번 더 스스로, 또는 전문가와 함께 점검하세요.</text>
+</svg>

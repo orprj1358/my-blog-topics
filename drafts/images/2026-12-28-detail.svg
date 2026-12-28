@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="620" viewBox="0 0 800 620">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EA"/>
+      <stop offset="100%" stop-color="#FFE7C7"/>
+    </linearGradient>
+    <linearGradient id="cardFillNow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF3E3"/>
+    </linearGradient>
+    <linearGradient id="cardFillNext" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFEFDC"/>
+      <stop offset="100%" stop-color="#FFD9A6"/>
+    </linearGradient>
+    <linearGradient id="badgeGradA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3C98A"/>
+      <stop offset="100%" stop-color="#A4661E"/>
+    </linearGradient>
+    <linearGradient id="badgeGradB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC77A"/>
+      <stop offset="100%" stop-color="#C96B1C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5E2E08" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="620" fill="url(#pageBg)"/>
+
+  <text x="400" y="54" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="27" font-weight="800" fill="#5E2E08" text-anchor="middle">지금 기준 vs 2027년 예상 변화</text>
+  <rect x="330" y="70" width="140" height="6" rx="3" fill="#C96B1C" opacity="0.7"/>
+
+  <!-- column headers -->
+  <g transform="translate(60,98)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="46" rx="16" fill="url(#badgeGradA)"/>
+    <text x="160" y="30" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#4A2608" text-anchor="middle">지금까지 기준</text>
+  </g>
+  <g transform="translate(420,98)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="46" rx="16" fill="url(#badgeGradB)"/>
+    <text x="160" y="30" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#4A2608" text-anchor="middle">2027년 예상 변화</text>
+  </g>
+
+  <!-- Row 1: 소득 기준 -->
+  <g transform="translate(60,166)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="110" rx="18" fill="url(#cardFillNow)"/>
+    <circle cx="42" cy="36" r="22" fill="url(#badgeGradA)"/>
+    <text x="42" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#4A2608" text-anchor="middle">1</text>
+    <text x="78" y="32" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#4A2608">부부합산 소득 기준</text>
+    <text x="22" y="76" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">기존 기준 유지, 예시 금액</text>
+    <text x="22" y="98" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#9A6A34">(예시) 연 7천만원 이하</text>
+  </g>
+  <g transform="translate(420,166)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="110" rx="18" fill="url(#cardFillNext)"/>
+    <circle cx="42" cy="36" r="22" fill="url(#badgeGradB)"/>
+    <text x="42" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#4A2608" text-anchor="middle">1</text>
+    <text x="78" y="32" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#4A2608">완화 논의 중인 구간</text>
+    <text x="22" y="76" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">신혼·다자녀 등 일부 상향 거론</text>
+    <text x="22" y="98" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#9A6A34">※ 확정 전, 예시일 뿐</text>
+  </g>
+
+  <!-- Row 2: 대출 한도 -->
+  <g transform="translate(60,290)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="110" rx="18" fill="url(#cardFillNow)"/>
+    <circle cx="42" cy="36" r="22" fill="url(#badgeGradA)"/>
+    <text x="42" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#4A2608" text-anchor="middle">2</text>
+    <text x="78" y="32" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#4A2608">주택가격·대출 한도</text>
+    <text x="22" y="76" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">지역·주택가격별 한도 차등 적용</text>
+    <text x="22" y="98" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#9A6A34">예시 수치는 상품설명서 확인 필요</text>
+  </g>
+  <g transform="translate(420,290)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="110" rx="18" fill="url(#cardFillNext)"/>
+    <circle cx="42" cy="36" r="22" fill="url(#badgeGradB)"/>
+    <text x="42" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#4A2608" text-anchor="middle">2</text>
+    <text x="78" y="32" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#4A2608">한도 조정 가능성</text>
+    <text x="22" y="76" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">총량관리 강화로 보수적 조정 거론</text>
+    <text x="22" y="98" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#9A6A34">공식 발표 전까지 유동적</text>
+  </g>
+
+  <!-- Row 3: 우대금리 -->
+  <g transform="translate(60,414)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="110" rx="18" fill="url(#cardFillNow)"/>
+    <circle cx="42" cy="36" r="22" fill="url(#badgeGradA)"/>
+    <text x="42" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#4A2608" text-anchor="middle">3</text>
+    <text x="78" y="32" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#4A2608">우대금리 조건</text>
+    <text x="22" y="76" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">청약통장 가입기간 등 가점 반영</text>
+    <text x="22" y="98" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#9A6A34">상품별 세부조건 상이</text>
+  </g>
+  <g transform="translate(420,414)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="320" height="110" rx="18" fill="url(#cardFillNext)"/>
+    <circle cx="42" cy="36" r="22" fill="url(#badgeGradB)"/>
+    <text x="42" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#4A2608" text-anchor="middle">3</text>
+    <text x="78" y="32" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#4A2608">가점 항목 개편 거론</text>
+    <text x="22" y="76" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">다자녀·생애최초 가점 확대 논의</text>
+    <text x="22" y="98" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#9A6A34">시행 시기는 추후 공지 예정</text>
+  </g>
+
+  <!-- connector arrow between columns -->
+  <g fill="#C96B1C" opacity="0.6">
+    <path d="M 385,214 L 415,221 L 385,228 Z"/>
+    <path d="M 385,338 L 415,345 L 385,352 Z"/>
+    <path d="M 385,462 L 415,469 L 385,476 Z"/>
+  </g>
+
+  <text x="400" y="590" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#A06A32" text-anchor="middle">※ 수치·기준은 예시이며, 실제 변경 여부는 확정 발표를 확인해야 합니다</text>
+</svg>

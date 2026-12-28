@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3DF"/>
+      <stop offset="50%" stop-color="#E08A2E"/>
+      <stop offset="100%" stop-color="#703B0E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD9A0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF8A4C" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FF8A4C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="houseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEAC2"/>
+      <stop offset="100%" stop-color="#C77F23"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0DC"/>
+      <stop offset="100%" stop-color="#B9611B"/>
+    </linearGradient>
+    <linearGradient id="calGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE0AE"/>
+      <stop offset="100%" stop-color="#8F4A12"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#3A1F05" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="roundedCanvas">
+      <rect x="0" y="0" width="1200" height="630" rx="36"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedCanvas)">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="1030" cy="150" r="270" fill="url(#glow1)"/>
+    <circle cx="140" cy="540" r="230" fill="url(#glow2)"/>
+
+    <!-- house silhouette, back -->
+    <g transform="translate(1015,250)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="118" fill="url(#houseGrad)"/>
+      <path d="M -46,10 L -46,50 L 46,50 L 46,10 L 0,-38 Z" fill="#5E2E08" opacity="0.85"/>
+      <rect x="-14" y="18" width="28" height="32" fill="#FFEAC2"/>
+    </g>
+
+    <!-- percent badge -->
+    <g transform="translate(1135,420)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="58" fill="url(#badgeGrad)"/>
+      <text x="0" y="18" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#5E2E08" text-anchor="middle">%</text>
+    </g>
+
+    <!-- calendar badge (2027 new-year timing) -->
+    <g transform="translate(900,480)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="46" fill="url(#calGrad)"/>
+      <text x="0" y="10" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4A2608" text-anchor="middle">2027</text>
+    </g>
+
+    <!-- connecting dashed lines -->
+    <g stroke="#FFE0AE" stroke-width="3" stroke-dasharray="6 8" opacity="0.65" fill="none">
+      <path d="M 1015,368 Q 1070,400 1135,400"/>
+      <path d="M 1010,470 Q 955,490 900,480"/>
+    </g>
+
+    <!-- title text -->
+    <text x="90" y="200" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="40" font-weight="800" fill="#4A2608">2027년 디딤돌·버팀목</text>
+    <text x="90" y="268" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="40" font-weight="800" fill="#4A2608">대출, 달라지는 기준은</text>
+
+    <rect x="92" y="298" width="230" height="14" rx="7" fill="#8F4A12" opacity="0.85"/>
+    <text x="92" y="362" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="500" fill="#6E3E0B">신청 전 미리 확인하기</text>
+    <text x="90" y="570" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#5E2E08" opacity="0.9">대출 / 정책모기지</text>
+  </g>
+</svg>

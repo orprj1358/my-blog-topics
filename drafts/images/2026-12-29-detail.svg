@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="700" viewBox="0 0 800 700">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6EA"/>
+      <stop offset="100%" stop-color="#FFE7C7"/>
+    </linearGradient>
+    <linearGradient id="cardFill1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF3E3"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3C98A"/>
+      <stop offset="100%" stop-color="#A4661E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5E2E08" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="700" fill="url(#pageBg)"/>
+
+  <text x="400" y="54" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="26" font-weight="800" fill="#5E2E08" text-anchor="middle">주택자금 소득·세액공제, 나는 어디에 해당할까</text>
+  <rect x="300" y="70" width="200" height="6" rx="3" fill="#C96B1C" opacity="0.7"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(60,100)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="140" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="54" cy="46" r="26" fill="url(#badgeGrad)"/>
+    <text x="54" y="55" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4A2608" text-anchor="middle">1</text>
+    <text x="96" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#4A2608">전세자금대출 원리금 상환액 소득공제</text>
+    <text x="96" y="70" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">대상: 무주택 세대주, 국민주택규모 이하 주택 임차</text>
+    <text x="96" y="96" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">체크포인트: 대출 실행일·전입일자 요건 함께 확인</text>
+    <text x="96" y="120" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#A06A32">※ 한도·비율은 매년 세법 기준에 따름 (예시 설명)</text>
+  </g>
+
+  <!-- arrow -->
+  <g fill="#C96B1C" opacity="0.7">
+    <path d="M 386,254 L 414,254 L 400,278 Z"/>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(60,290)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="140" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="54" cy="46" r="26" fill="url(#badgeGrad)"/>
+    <text x="54" y="55" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4A2608" text-anchor="middle">2</text>
+    <text x="96" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#4A2608">주택담보대출 장기 이자 상환액 소득공제</text>
+    <text x="96" y="70" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">대상: 1주택 세대주, 상환기간·주택가격 등 요건 충족</text>
+    <text x="96" y="96" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">체크포인트: 고정금리·비거치식 여부에 따라 한도 차등</text>
+    <text x="96" y="120" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#A06A32">※ 한도·비율은 매년 세법 기준에 따름 (예시 설명)</text>
+  </g>
+
+  <!-- arrow -->
+  <g fill="#C96B1C" opacity="0.7">
+    <path d="M 386,444 L 414,444 L 400,468 Z"/>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(60,480)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="680" height="140" rx="20" fill="url(#cardFill1)"/>
+    <circle cx="54" cy="46" r="26" fill="url(#badgeGrad)"/>
+    <text x="54" y="55" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4A2608" text-anchor="middle">3</text>
+    <text x="96" y="40" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="700" fill="#4A2608">월세 세액공제</text>
+    <text x="96" y="70" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">대상: 무주택 세대주(또는 세대원), 총급여 등 요건 충족</text>
+    <text x="96" y="96" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#7A4A1E">체크포인트: 임대차계약서상 주소와 전입신고 일치 여부</text>
+    <text x="96" y="120" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#A06A32">※ 한도·비율은 매년 세법 기준에 따름 (예시 설명)</text>
+  </g>
+
+  <text x="400" y="665" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#A06A32" text-anchor="middle">※ 정확한 공제 대상·한도는 국세청 홈택스 공식 안내를 확인하세요</text>
+</svg>

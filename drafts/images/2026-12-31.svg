@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCEBFF"/>
+      <stop offset="50%" stop-color="#3B6FD6"/>
+      <stop offset="100%" stop-color="#0E2A5E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9FD4FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9FD4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9E0FF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C9E0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="houseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#9FC4F2"/>
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE7B0"/>
+      <stop offset="100%" stop-color="#E8A23D"/>
+    </linearGradient>
+    <linearGradient id="calGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4F8FF"/>
+      <stop offset="100%" stop-color="#6E93D6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0A1B3E" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="roundedCanvas">
+      <rect x="0" y="0" width="1200" height="630" rx="36"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedCanvas)">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="1040" cy="150" r="270" fill="url(#glow1)"/>
+    <circle cx="140" cy="540" r="230" fill="url(#glow2)"/>
+
+    <!-- house icon -->
+    <g transform="translate(1000,235)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="122" fill="url(#houseGrad)"/>
+      <polygon points="0,-56 54,-8 -54,-8" fill="url(#roofGrad)"/>
+      <rect x="-40" y="-8" width="80" height="58" rx="6" fill="#2F5AA8"/>
+      <rect x="-14" y="16" width="28" height="34" rx="4" fill="#EAF3FF"/>
+      <rect x="-30" y="2" width="16" height="14" rx="2" fill="#EAF3FF"/>
+      <rect x="14" y="2" width="16" height="14" rx="2" fill="#EAF3FF"/>
+    </g>
+
+    <!-- calendar badge -->
+    <g transform="translate(1140,420)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="58" fill="url(#calGrad)"/>
+      <rect x="-24" y="-20" width="48" height="40" rx="6" fill="#1C3E78"/>
+      <rect x="-24" y="-20" width="48" height="12" rx="6" fill="#E8A23D"/>
+      <text x="0" y="10" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#F4F8FF" text-anchor="middle">1</text>
+    </g>
+
+    <!-- checklist badge -->
+    <g transform="translate(905,480)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="46" fill="#2F5AA8"/>
+      <path d="M-16,0 L-5,12 L18,-14" fill="none" stroke="#DCEBFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- connecting dashed lines -->
+    <g stroke="#CFE4FF" stroke-width="3" stroke-dasharray="6 8" opacity="0.65" fill="none">
+      <path d="M 1010,352 Q 1080,390 1140,404"/>
+      <path d="M 1000,468 Q 955,490 905,480"/>
+    </g>
+
+    <!-- title text -->
+    <text x="90" y="200" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="38" font-weight="800" fill="#F4F8FF">2027년 부동산 제도,</text>
+    <text x="90" y="268" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="38" font-weight="800" fill="#F4F8FF">연말에 미리 체크하기</text>
+
+    <rect x="92" y="298" width="230" height="14" rx="7" fill="#9FD4FF" opacity="0.9"/>
+    <text x="92" y="362" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="500" fill="#D8E8FF">새해부터 달라지는 것들</text>
+    <text x="90" y="570" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#D8E8FF" opacity="0.9">부동산정책 / 연말체크리스트</text>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F7FF"/>
+      <stop offset="100%" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <linearGradient id="beforeCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCE6F5"/>
+    </linearGradient>
+    <linearGradient id="afterCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E9F1FF"/>
+      <stop offset="100%" stop-color="#BFD9FF"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B8DE0"/>
+      <stop offset="100%" stop-color="#1C3E78"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9FC4F2"/>
+      <stop offset="100%" stop-color="#2F5AA8"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0E2A5E" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="56" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="26" font-weight="800" fill="#1C3E78" text-anchor="middle">연말까지 vs 2027년 1월부터</text>
+  <text x="400" y="86" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="500" fill="#4A6BA0" text-anchor="middle">새해 들어 다시 확인해야 할 세 가지 체크포인트</text>
+
+  <text x="195" y="128" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="700" fill="#5B7CB5" text-anchor="middle">작년 기준(BEFORE)</text>
+  <text x="605" y="128" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="700" fill="#1C3E78" text-anchor="middle">새해 기준(AFTER)</text>
+
+  <!-- Row 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="148" width="270" height="100" rx="16" fill="url(#beforeCard)"/>
+    <rect x="470" y="148" width="270" height="100" rx="16" fill="url(#afterCard)"/>
+  </g>
+  <circle cx="400" cy="198" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="205" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#F4F8FF" text-anchor="middle">1</text>
+  <path d="M332,198 L372,198" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)"/>
+  <path d="M428,198 L468,198" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)"/>
+  <text x="195" y="188" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#2B3A55" text-anchor="middle">양도·보유세제</text>
+  <text x="195" y="212" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#4A5775" text-anchor="middle">작년 기준 1주택·다주택</text>
+  <text x="195" y="230" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#4A5775" text-anchor="middle">판단 기준을 그대로 적용</text>
+  <text x="605" y="188" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#15294F" text-anchor="middle">개정 기준 재확인</text>
+  <text x="605" y="212" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A3B5E" text-anchor="middle">보유·거주 요건 변경 여부</text>
+  <text x="605" y="230" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A3B5E" text-anchor="middle">세무서·세무사 사전 확인</text>
+
+  <!-- Row 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="278" width="270" height="100" rx="16" fill="url(#beforeCard)"/>
+    <rect x="470" y="278" width="270" height="100" rx="16" fill="url(#afterCard)"/>
+  </g>
+  <circle cx="400" cy="328" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="335" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#F4F8FF" text-anchor="middle">2</text>
+  <path d="M332,328 L372,328" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)"/>
+  <path d="M428,328 L468,328" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)"/>
+  <text x="195" y="318" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#2B3A55" text-anchor="middle">임대차 신고</text>
+  <text x="195" y="342" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#4A5775" text-anchor="middle">기존 계약 기준 신고</text>
+  <text x="195" y="360" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#4A5775" text-anchor="middle">기한·절차 숙지</text>
+  <text x="605" y="318" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#15294F" text-anchor="middle">새 계약·갱신 시 재확인</text>
+  <text x="605" y="342" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A3B5E" text-anchor="middle">전월세·실거래가 신고</text>
+  <text x="605" y="360" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A3B5E" text-anchor="middle">지침 변경 여부 점검</text>
+
+  <!-- Row 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="408" width="270" height="100" rx="16" fill="url(#beforeCard)"/>
+    <rect x="470" y="408" width="270" height="100" rx="16" fill="url(#afterCard)"/>
+  </g>
+  <circle cx="400" cy="458" r="26" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="400" y="465" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#F4F8FF" text-anchor="middle">3</text>
+  <path d="M332,458 L372,458" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)"/>
+  <path d="M428,458 L468,458" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)"/>
+  <text x="195" y="448" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#2B3A55" text-anchor="middle">대출 연계 규제</text>
+  <text x="195" y="472" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#4A5775" text-anchor="middle">기존 대출 한도 기준으로</text>
+  <text x="195" y="490" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#4A5775" text-anchor="middle">구입·보유 계획 수립</text>
+  <text x="605" y="448" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#15294F" text-anchor="middle">세제·금융 규제 함께 점검</text>
+  <text x="605" y="472" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A3B5E" text-anchor="middle">국토부·국세청 공지로</text>
+  <text x="605" y="490" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#2A3B5E" text-anchor="middle">시행일·기준 재확인</text>
+
+  <text x="400" y="560" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#5B7CB5" text-anchor="middle">※ 구체적 수치·시행일은 예시이며 실제 기준은 공식 공지로 확인이 필요합니다</text>
+
+  <defs>
+    <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2F5AA8"/>
+    </marker>
+  </defs>
+</svg>

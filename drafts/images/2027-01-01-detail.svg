@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="pageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6E9"/>
+      <stop offset="100%" stop-color="#FFE7C4"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE3B4"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F0B15C"/>
+      <stop offset="100%" stop-color="#B5692A"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0B15C"/>
+      <stop offset="100%" stop-color="#B5692A"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#5A2E0A" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pageBg)"/>
+
+  <text x="400" y="56" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="26" font-weight="800" fill="#5A2E0A" text-anchor="middle">새해 대출 점검, 3단계로 정리하기</text>
+  <text x="400" y="86" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="500" fill="#8A5A2E" text-anchor="middle">오늘부터 시작하는 간단한 체크 순서</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="70" y="128" width="660" height="110" rx="18" fill="url(#cardGrad)"/>
+  </g>
+  <circle cx="128" cy="183" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="128" y="192" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFF6E9" text-anchor="middle">1</text>
+  <text x="180" y="168" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="18" font-weight="700" fill="#5A2E0A">현황 파악</text>
+  <text x="180" y="196" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#7A4A1E">보유 대출의 금리 유형·만기·상환 방식을</text>
+  <text x="180" y="218" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#7A4A1E">은행·상품별로 다시 정리해보기</text>
+
+  <!-- connector -->
+  <path d="M 400,238 L 400,268" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)" fill="none"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="70" y="278" width="660" height="110" rx="18" fill="url(#cardGrad)"/>
+  </g>
+  <circle cx="128" cy="333" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="128" y="342" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFF6E9" text-anchor="middle">2</text>
+  <text x="180" y="318" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="18" font-weight="700" fill="#5A2E0A">시장 점검</text>
+  <text x="180" y="346" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#7A4A1E">새해 기준금리·시장금리 흐름과 은행별</text>
+  <text x="180" y="368" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#7A4A1E">금리 공시를 함께 확인하기</text>
+
+  <!-- connector -->
+  <path d="M 400,388 L 400,418" stroke="url(#arrowGrad)" stroke-width="4" marker-end="url(#arrowHead)" fill="none"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="70" y="428" width="660" height="110" rx="18" fill="url(#cardGrad)"/>
+  </g>
+  <circle cx="128" cy="483" r="30" fill="url(#badgeGrad)" filter="url(#cardShadow)"/>
+  <text x="128" y="492" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#FFF6E9" text-anchor="middle">3</text>
+  <text x="180" y="468" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="18" font-weight="700" fill="#5A2E0A">전략 조정</text>
+  <text x="180" y="496" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#7A4A1E">변동·고정금리 전환, 대환대출 등 선택지를</text>
+  <text x="180" y="518" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#7A4A1E">금융사 상담을 통해 다시 비교해보기</text>
+
+  <text x="400" y="572" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="13" fill="#8A5A2E" text-anchor="middle">※ 구체적 금리·한도는 예시이며 실제 조건은 금융사 상담으로 확인이 필요합니다</text>
+
+  <defs>
+    <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#B5692A"/>
+    </marker>
+  </defs>
+</svg>

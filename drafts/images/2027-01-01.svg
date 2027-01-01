@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE9C7"/>
+      <stop offset="50%" stop-color="#E08A2E"/>
+      <stop offset="100%" stop-color="#7A3B0E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD699" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFD699" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF1DC" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFF1DC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEFCB"/>
+      <stop offset="100%" stop-color="#E7A94B"/>
+    </linearGradient>
+    <linearGradient id="coinInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6E5"/>
+      <stop offset="100%" stop-color="#F0BE6E"/>
+    </linearGradient>
+    <linearGradient id="calGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6E9"/>
+      <stop offset="100%" stop-color="#D88F4C"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#4A2508" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="roundedCanvas">
+      <rect x="0" y="0" width="1200" height="630" rx="36"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedCanvas)">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="1040" cy="150" r="270" fill="url(#glow1)"/>
+    <circle cx="140" cy="540" r="230" fill="url(#glow2)"/>
+
+    <!-- coin / percent icon -->
+    <g transform="translate(1000,235)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="122" fill="url(#coinGrad)"/>
+      <circle cx="0" cy="0" r="92" fill="url(#coinInner)" stroke="#D99A4E" stroke-width="4"/>
+      <text x="0" y="22" font-family="Arial, sans-serif" font-size="64" font-weight="800" fill="#B5692A" text-anchor="middle">%</text>
+    </g>
+
+    <!-- calendar badge : new year -->
+    <g transform="translate(1140,420)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="58" fill="url(#calGrad)"/>
+      <rect x="-24" y="-20" width="48" height="40" rx="6" fill="#8A4A16"/>
+      <rect x="-24" y="-20" width="48" height="12" rx="6" fill="#FFD699"/>
+      <text x="0" y="10" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#FFF6E9" text-anchor="middle">1/1</text>
+    </g>
+
+    <!-- checklist badge -->
+    <g transform="translate(905,480)" filter="url(#softShadow)">
+      <circle cx="0" cy="0" r="46" fill="#B5692A"/>
+      <path d="M-16,0 L-5,12 L18,-14" fill="none" stroke="#FFF1DC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- connecting dashed lines -->
+    <g stroke="#FFE1B0" stroke-width="3" stroke-dasharray="6 8" opacity="0.65" fill="none">
+      <path d="M 1010,352 Q 1080,390 1140,404"/>
+      <path d="M 1000,468 Q 955,490 905,480"/>
+    </g>
+
+    <!-- title text -->
+    <text x="90" y="200" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="38" font-weight="800" fill="#4A2508">2027년을 여는 오늘,</text>
+    <text x="90" y="268" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="38" font-weight="800" fill="#4A2508">대출 전략부터 재점검</text>
+
+    <rect x="92" y="298" width="230" height="14" rx="7" fill="#FFD699" opacity="0.9"/>
+    <text x="92" y="362" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="500" fill="#6E3A12">새해 첫날, 내 대출부터 점검하기</text>
+    <text x="90" y="570" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#6E3A12" opacity="0.9">대출 / 새해 재무계획</text>
+  </g>
+</svg>
